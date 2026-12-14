@@ -30,7 +30,7 @@ XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 ECAS = "urn:ontology:ecommerce-after-sales#"
 RULES = "urn:ontology:ecommerce-after-sales:rules#"
 
-LIGHTRAG_DIR = Path(r"D:\aiagent\lightrag\LightRAG")
+LIGHTRAG_DIR = Path(__file__).resolve().parent.parent
 FILE_PATH = "ecommerce_after_sales_with_swrl_v0.2.0.owl"
 DOC_ID = "owl-ecommerce-after-sales-v0.2.0"
 

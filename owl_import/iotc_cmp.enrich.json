@@ -1,0 +1,3735 @@
+{
+  "tables": {
+    "BatchParam": {
+      "notes": [
+        "源系统表注释：批量查询参数"
+      ],
+      "llm_done": true
+    },
+    "BatchParamInst": {
+      "llm_done": true
+    },
+    "AttrValue": {
+      "zh": "属性值表",
+      "llm_done": true
+    },
+    "BatchItemInst": {
+      "zh": "批量查询项",
+      "llm_done": true
+    },
+    "B2b2cOfferConfig": {
+      "zh": "B2B2C主套餐配置表",
+      "notes": [
+        "源系统表注释：B2B2C主套餐配置表"
+      ],
+      "llm_done": true
+    },
+    "BatchQueryInst": {
+      "zh": "批量查询实例",
+      "llm_done": true
+    },
+    "AttrSpec": {
+      "zh": "属性规格表",
+      "llm_done": true
+    },
+    "BatchQuery": {
+      "zh": "批量查询",
+      "notes": [
+        "源系统表注释：批量查询"
+      ],
+      "llm_done": true
+    },
+    "BatchSheet": {
+      "zh": "批量查询sheet",
+      "llm_done": true
+    },
+    "BatchTaskList": {
+      "notes": [
+        "源系统表注释：批量任务明细表，主任务上传excel记录落表到子任务表，进行子任务处理记录"
+      ],
+      "llm_done": true
+    },
+    "BatchTaskConfig": {
+      "zh": "批量任务配置表",
+      "llm_done": true
+    },
+    "BillingOptionalPackage": {
+      "notes": [
+        "源系统表注释：计费订购可选包表"
+      ],
+      "llm_done": true
+    },
+    "BatchTask": {
+      "zh": "批量任务表",
+      "llm_done": true
+    },
+    "BatchTaskOrder": {
+      "zh": "批量主任务表",
+      "notes": [
+        "源系统表注释：批量主任务表,用来记录客户发起的批量主任务"
+      ],
+      "llm_done": true
+    },
+    "BillingRechargeLog": {
+      "zh": "计费充值日志表",
+      "notes": [
+        "源系统表注释：计费充值日志表"
+      ],
+      "llm_done": true
+    },
+    "Bulletin": {
+      "llm_done": true
+    },
+    "BbcOfferAccuCfg": {
+      "zh": "BBC套餐累积量类型表",
+      "notes": [
+        "源系统表注释：BBC套餐累积量类型表"
+      ],
+      "llm_done": true
+    },
+    "BulletinRcvObjRel": {
+      "zh": "公告接收对象表",
+      "llm_done": true
+    },
+    "CarrierCodeConfig": {
+      "llm_done": true
+    },
+    "CardInfoPushRecord": {
+      "zh": "号卡信息推送记录表",
+      "llm_done": true
+    },
+    "BusiEntryRstr": {
+      "zh": "业务限制配置表",
+      "llm_done": true
+    },
+    "BusiAttrLinkRela": {
+      "zh": "属性联动关系表",
+      "llm_done": true
+    },
+    "BusiEntryRstrTemplate": {
+      "zh": "业务模板配置表",
+      "llm_done": true
+    },
+    "CmpBatchField": {
+      "notes": [
+        "源系统表注释：批量模板字段定义表"
+      ],
+      "llm_done": true
+    },
+    "CmpBatchTemplate": {
+      "zh": "5G连接管理批量模板表",
+      "llm_done": true
+    },
+    "CmpMtsOfferConfig": {
+      "zh": "MTS套餐配置",
+      "notes": [
+        "源系统表注释：mts套餐配置"
+      ],
+      "llm_done": true
+    },
+    "CmpBattmplField": {
+      "zh": "批量模板字段关系表",
+      "notes": [
+        "源系统表注释：批量模板字段关系表"
+      ],
+      "llm_done": true
+    },
+    "CountryCodeDictionary": {
+      "llm_done": true
+    },
+    "CmpWebbingOfferConfig": {
+      "zh": "webbing套餐配置",
+      "notes": [
+        "源系统表注释：webbing套餐配置"
+      ],
+      "llm_done": true
+    },
+    "CmpYoocarOfferConfig": {
+      "zh": "yoocar套餐配置",
+      "notes": [
+        "源系统表注释：yoocar套餐配置"
+      ],
+      "llm_done": true
+    },
+    "DataPushSftpConfig": {
+      "zh": "SFTP推送MVNE用量数据配置表",
+      "notes": [
+        "源系统表注释：sftp推送mvne用量数据配置表"
+      ],
+      "llm_done": true
+    },
+    "EsimCmpManageCard": {
+      "zh": "eSIM代管卡资源表",
+      "llm_done": true
+    },
+    "EsimRecord": {
+      "zh": "eSIM操作记录表",
+      "notes": [
+        "源系统表注释：esim操作记录表"
+      ],
+      "llm_done": true
+    },
+    "GwService": {
+      "notes": [
+        "源系统表注释：API网关服务"
+      ],
+      "llm_done": true
+    },
+    "GwUser": {
+      "zh": "API网关账号",
+      "notes": [
+        "源系统表注释：API网关账号"
+      ],
+      "llm_done": true
+    },
+    "IotcCmpApiLog": {
+      "zh": "IoT-CMP 接口执行日志表",
+      "notes": [
+        "源系统表注释：IoT-CMP 接口/方法执行日志表"
+      ],
+      "llm_done": true
+    },
+    "EsimInst": {
+      "zh": "eSIM卡实例表",
+      "notes": [
+        "源系统表注释：esim卡实例表"
+      ],
+      "llm_done": true
+    },
+    "LocaleMessage": {
+      "llm_done": true
+    },
+    "Menu": {
+      "notes": [
+        "源系统表注释：菜单表"
+      ],
+      "llm_done": true
+    },
+    "MtsAuthInfo": {
+      "zh": "MTS客户实名制配置表",
+      "llm_done": true
+    },
+    "NetworkCountryOperatorCode": {
+      "notes": [
+        "源系统表注释：国家供应商编码字典表"
+      ],
+      "llm_done": true
+    },
+    "Offer": {
+      "llm_done": true
+    },
+    "OfferRelRole": {
+      "zh": "销售品角色表",
+      "llm_done": true
+    },
+    "OfferProdRel": {
+      "zh": "产销品关系表",
+      "notes": [
+        "源系统表注释：产销品关系表"
+      ],
+      "llm_done": true
+    },
+    "OfferSkuAttr": {
+      "zh": "国家配置表",
+      "llm_done": true
+    },
+    "OfferSku": {
+      "zh": "商品推送表",
+      "llm_done": true
+    },
+    "OfferRelRely": {
+      "zh": "销售品关系表",
+      "llm_done": true
+    },
+    "OfferServPrivCfg": {
+      "zh": "报价服务权限配置",
+      "llm_done": true
+    },
+    "OperLog": {
+      "zh": "操作日志表",
+      "llm_done": true
+    },
+    "Operation": {
+      "zh": "操作表",
+      "notes": [
+        "源系统表注释：操作表"
+      ],
+      "llm_done": true
+    },
+    "Privilege": {
+      "llm_done": true
+    },
+    "PackageThresholdAlert": {
+      "zh": "套餐达量提醒日志表",
+      "notes": [
+        "源系统表注释：套餐达量提醒日志表"
+      ],
+      "llm_done": true
+    },
+    "ProdInstCommercialRecord": {
+      "notes": [
+        "源系统表注释：转商号卡记录"
+      ],
+      "llm_done": true
+    },
+    "Param": {
+      "llm_done": true
+    },
+    "ProdInstContractExpireRecord": {
+      "zh": "产品实例合约到期记录",
+      "llm_done": true
+    },
+    "PrivGrant": {
+      "zh": "授权表",
+      "llm_done": true
+    },
+    "ReadBulletin": {
+      "llm_done": true
+    },
+    "PushFailRetry": {
+      "notes": [
+        "源系统表注释：推送失败重试记录表"
+      ],
+      "llm_done": true
+    },
+    "ProdRel": {
+      "zh": "产品关系表",
+      "notes": [
+        "源系统表注释：产品关系表"
+      ],
+      "llm_done": true
+    },
+    "Role": {
+      "llm_done": true
+    },
+    "RuleCertificate": {
+      "zh": "规则证书表",
+      "llm_done": true
+    },
+    "ServiceOffer": {
+      "llm_done": true
+    },
+    "RuleRecord": {
+      "zh": "规则触发记录表",
+      "llm_done": true
+    },
+    "RuleSimRecord": {
+      "zh": "规则卡号集合表",
+      "llm_done": true
+    },
+    "RuleSupplierRel": {
+      "zh": "供应商规则对象类型配置表",
+      "llm_done": true
+    },
+    "RuleStrategy": {
+      "zh": "规则策略表",
+      "llm_done": true
+    },
+    "SmsConfig": {
+      "zh": "短信配置表",
+      "llm_done": true
+    },
+    "SubPush": {
+      "llm_done": true
+    },
+    "SupplierAccountConfig": {
+      "zh": "供应商客户账号配置表",
+      "llm_done": true
+    },
+    "SimCardActiveReport": {
+      "zh": "SIM开卡日报记录表",
+      "llm_done": true
+    },
+    "SysDocument": {
+      "zh": "系统资料表",
+      "llm_done": true
+    },
+    "SupplierCustomerConfig": {
+      "zh": "供应商客户关系配置表",
+      "llm_done": true
+    },
+    "SupplierApnAttrConfig": {
+      "zh": "供应商APN属性关系配置表",
+      "llm_done": true
+    },
+    "SmsRecord": {
+      "zh": "短信发送记录表",
+      "notes": [
+        "源系统表注释：短信发送记录表"
+      ],
+      "llm_done": true
+    },
+    "UserCustRela": {
+      "llm_done": true
+    },
+    "SysUserPlatformBind": {
+      "notes": [
+        "源系统表注释：系统账号第三方平台绑定表"
+      ],
+      "llm_done": true
+    },
+    "WebhookRecordDetail": {
+      "zh": "webhook处理明细表",
+      "llm_done": true
+    },
+    "SystemUser": {
+      "zh": "账号表",
+      "notes": [
+        "源系统表注释：账号表"
+      ],
+      "llm_done": true
+    },
+    "WebhookRecord": {
+      "zh": "Webhook推送记录表",
+      "notes": [
+        "源系统表注释：webhook推送记录表"
+      ],
+      "llm_done": true
+    }
+  },
+  "columns": {
+    "batch_param_required": {
+      "notes": [
+        "源系统注释：是否必填(1是，0否)"
+      ]
+    },
+    "attr_value_EXT_ATTR_VALUE_ID": {
+      "zh": "外部属性值标识"
+    },
+    "attr_value_attr_id": {
+      "zh": "属性规格业务编码"
+    },
+    "attr_value_attr_value": {
+      "zh": "属性值"
+    },
+    "attr_value_attr_value_desc": {
+      "zh": "属性值描述"
+    },
+    "attr_value_attr_value_id": {
+      "zh": "属性值主键"
+    },
+    "attr_value_attr_value_level": {
+      "zh": "属性值层级"
+    },
+    "attr_value_attr_value_name": {
+      "zh": "属性值名称"
+    },
+    "attr_value_attr_value_sort": {
+      "zh": "属性值显示顺序号"
+    },
+    "attr_value_create_date": {
+      "zh": "创建时间"
+    },
+    "attr_value_create_staff": {
+      "zh": "创建员工"
+    },
+    "attr_value_crt_version": {
+      "zh": "创建版本号"
+    },
+    "attr_value_par_attr_value_id": {
+      "zh": "上级属性值标识",
+      "notes": [
+        "源系统注释：上级属性值标识，默认"
+      ]
+    },
+    "attr_value_remark": {
+      "zh": "备注"
+    },
+    "attr_value_shard1": {
+      "zh": "分片键1",
+      "notes": [
+        "源系统注释：分片键1，固定值-1。"
+      ]
+    },
+    "attr_value_shard2": {
+      "zh": "分片键2",
+      "notes": [
+        "源系统注释：分片键2，固定值-1。"
+      ]
+    },
+    "attr_value_status_cd": {
+      "zh": "状态"
+    },
+    "attr_value_status_date": {
+      "zh": "状态修改时间"
+    },
+    "attr_value_tenant_id": {
+      "zh": "租户标识"
+    },
+    "attr_value_update_date": {
+      "zh": "修改时间"
+    },
+    "attr_value_update_staff": {
+      "zh": "修改员工"
+    },
+    "attr_value_use_version": {
+      "zh": "在用版本号"
+    },
+    "batch_item_inst_create_date": {
+      "zh": "创建时间"
+    },
+    "batch_item_inst_create_user": {
+      "zh": "创建账户"
+    },
+    "batch_item_inst_handle_times": {
+      "zh": "处理次数"
+    },
+    "batch_item_inst_item_inst_id": {
+      "zh": "查询项标识"
+    },
+    "batch_item_inst_query_inst_id": {
+      "zh": "查询实例标识"
+    },
+    "batch_item_inst_row_params": {
+      "zh": "查询行参数",
+      "notes": [
+        "源系统注释：查询行参数,多列以分隔符“|#|”隔开"
+      ]
+    },
+    "batch_item_inst_shard": {
+      "zh": "分片键"
+    },
+    "batch_item_inst_sheet_id": {
+      "zh": "sheet序号"
+    },
+    "batch_item_inst_status_cd": {
+      "zh": "处理状态"
+    },
+    "batch_item_inst_status_date": {
+      "zh": "状态时间"
+    },
+    "batch_item_inst_status_reason": {
+      "zh": "状态原因"
+    },
+    "b2b2c_offer_config_attr_id": {
+      "zh": "套餐属性标识"
+    },
+    "b2b2c_offer_config_attr_name": {
+      "zh": "属性标识名称"
+    },
+    "b2b2c_offer_config_attr_value": {
+      "zh": "套餐属性值"
+    },
+    "b2b2c_offer_config_config_id": {
+      "zh": "主键"
+    },
+    "b2b2c_offer_config_create_staff": {
+      "zh": "创建人"
+    },
+    "b2b2c_offer_config_create_time": {
+      "zh": "创建时间"
+    },
+    "b2b2c_offer_config_offer_category": {
+      "zh": "套餐类别"
+    },
+    "b2b2c_offer_config_offer_name": {
+      "zh": "套餐名称"
+    },
+    "b2b2c_offer_config_offer_type": {
+      "zh": "套餐类型",
+      "notes": [
+        "源系统注释：套餐类型 11:主套餐,12:可选包"
+      ]
+    },
+    "b2b2c_offer_config_remark": {
+      "zh": "备注"
+    },
+    "b2b2c_offer_config_remark1": {
+      "zh": "预留备注1"
+    },
+    "b2b2c_offer_config_update_staff": {
+      "zh": "更新人"
+    },
+    "b2b2c_offer_config_update_time": {
+      "zh": "更新时间"
+    },
+    "b2b2c_offer_config_hasOffer__column": {
+      "zh": "套餐ID"
+    },
+    "batch_query_inst_busi_type": {
+      "zh": "业务类型"
+    },
+    "batch_query_inst_corp_id": {
+      "zh": "企业客户"
+    },
+    "batch_query_inst_create_date": {
+      "zh": "创建时间"
+    },
+    "batch_query_inst_create_user": {
+      "zh": "创建账户"
+    },
+    "batch_query_inst_file_type": {
+      "zh": "输出文件类型"
+    },
+    "batch_query_inst_progress": {
+      "zh": "完成进度"
+    },
+    "batch_query_inst_query_id": {
+      "zh": "查询标识"
+    },
+    "batch_query_inst_query_inst_id": {
+      "zh": "查询实例标识"
+    },
+    "batch_query_inst_remark": {
+      "zh": "备注"
+    },
+    "batch_query_inst_result_file": {
+      "zh": "结果文件"
+    },
+    "batch_query_inst_sale_city_id": {
+      "zh": "销售单位"
+    },
+    "batch_query_inst_shard": {
+      "zh": "分片键"
+    },
+    "batch_query_inst_source": {
+      "zh": "下载来源"
+    },
+    "batch_query_inst_start_date": {
+      "zh": "开始时间"
+    },
+    "batch_query_inst_status_cd": {
+      "zh": "处理状态"
+    },
+    "batch_query_inst_status_date": {
+      "zh": "状态时间"
+    },
+    "attr_spec_ATTR_FORMAT_MSG": {
+      "zh": "格式提示"
+    },
+    "attr_spec_BSN_CODE": {
+      "zh": "BSN编码"
+    },
+    "attr_spec_attr_desc": {
+      "zh": "属性规格描述"
+    },
+    "attr_spec_attr_format": {
+      "zh": "属性值格式"
+    },
+    "attr_spec_attr_id": {
+      "zh": "属性主键"
+    },
+    "attr_spec_attr_length": {
+      "zh": "属性值长度"
+    },
+    "attr_spec_attr_name": {
+      "zh": "属性规格名称"
+    },
+    "attr_spec_attr_nbr": {
+      "zh": "属性规格编号"
+    },
+    "attr_spec_attr_value_data_type": {
+      "zh": "属性值数据类型"
+    },
+    "attr_spec_attr_value_type": {
+      "zh": "属性值类型"
+    },
+    "attr_spec_busi_type_id": {
+      "zh": "业务大类主键"
+    },
+    "attr_spec_create_date": {
+      "zh": "创建时间"
+    },
+    "attr_spec_create_staff": {
+      "zh": "创建员工"
+    },
+    "attr_spec_crt_version": {
+      "zh": "创建版本号"
+    },
+    "attr_spec_default_value": {
+      "zh": "默认值"
+    },
+    "attr_spec_ext_attr_cd": {
+      "zh": "外部属性状态"
+    },
+    "attr_spec_is_dany_attr": {
+      "zh": "是否动态属性"
+    },
+    "attr_spec_is_display": {
+      "zh": "是否显示",
+      "notes": [
+        "源系统注释：0：不显示 1：显示"
+      ]
+    },
+    "attr_spec_is_edit": {
+      "zh": "是否可编辑",
+      "notes": [
+        "源系统注释：0：不可编辑 1：可编辑"
+      ]
+    },
+    "attr_spec_is_nullable": {
+      "zh": "是否可空"
+    },
+    "attr_spec_is_only_cmp": {
+      "zh": "是否CMP内部属性",
+      "notes": [
+        "源系统注释：CMP内部属性，0：不是，1：是"
+      ]
+    },
+    "attr_spec_is_unique": {
+      "zh": "是否唯一"
+    },
+    "attr_spec_md_nbr": {
+      "zh": "主数据编码"
+    },
+    "attr_spec_par_attr_id": {
+      "zh": "父级属性标识"
+    },
+    "attr_spec_remark": {
+      "zh": "备注"
+    },
+    "attr_spec_shard1": {
+      "zh": "分片键1",
+      "notes": [
+        "源系统注释：分片键1，固定值-1。"
+      ]
+    },
+    "attr_spec_shard2": {
+      "zh": "分片键2",
+      "notes": [
+        "源系统注释：分片键2，固定值-1。"
+      ]
+    },
+    "attr_spec_status_cd": {
+      "zh": "状态"
+    },
+    "attr_spec_status_date": {
+      "zh": "状态修改时间"
+    },
+    "attr_spec_tenant_id": {
+      "zh": "租户标识"
+    },
+    "attr_spec_update_date": {
+      "zh": "修改时间"
+    },
+    "attr_spec_update_staff": {
+      "zh": "修改员工"
+    },
+    "attr_spec_use_version": {
+      "zh": "在用版本号"
+    },
+    "attr_spec_value_from": {
+      "zh": "取值范围最小值"
+    },
+    "attr_spec_value_to": {
+      "zh": "取值范围最大值"
+    },
+    "batch_query_busi_type": {
+      "zh": "业务类型"
+    },
+    "batch_query_col_num": {
+      "zh": "查询行参数列数"
+    },
+    "batch_query_create_date": {
+      "zh": "创建时间"
+    },
+    "batch_query_create_user": {
+      "zh": "创建账户"
+    },
+    "batch_query_delimiter": {
+      "zh": "分隔符",
+      "notes": [
+        "源系统注释：分隔符(当文件类型为txt时，分隔符需要设置)"
+      ]
+    },
+    "batch_query_field1": {
+      "zh": "预留字段1"
+    },
+    "batch_query_field2": {
+      "zh": "预留字段2"
+    },
+    "batch_query_field3": {
+      "zh": "预留字段3"
+    },
+    "batch_query_file_tmpl": {
+      "zh": "输出文件名"
+    },
+    "batch_query_file_type": {
+      "zh": "输出文件类型"
+    },
+    "batch_query_max_num": {
+      "zh": "查询行上限"
+    },
+    "batch_query_query_desc": {
+      "zh": "批量查询描述"
+    },
+    "batch_query_query_id": {
+      "zh": "查询标识"
+    },
+    "batch_query_query_name": {
+      "zh": "批量查询名称"
+    },
+    "batch_query_query_tmpl": {
+      "zh": "查询模版"
+    },
+    "batch_query_result_tmpl": {
+      "zh": "输出模版"
+    },
+    "batch_query_start_pos": {
+      "zh": "查询行参数开始位置"
+    },
+    "batch_query_sys_source": {
+      "zh": "查询系统来源"
+    },
+    "batch_query_threshold": {
+      "zh": "压缩阀值"
+    },
+    "batch_sheet_OUTPUT_TITLES": {
+      "zh": "输出标题"
+    },
+    "batch_sheet_busi_type": {
+      "zh": "业务类型"
+    },
+    "batch_sheet_create_date": {
+      "zh": "创建时间"
+    },
+    "batch_sheet_create_user": {
+      "zh": "创建账户"
+    },
+    "batch_sheet_output_fields": {
+      "zh": "输出属性列",
+      "notes": [
+        "源系统注释：输出属性列,多列以分隔符“|#|”隔开"
+      ]
+    },
+    "batch_sheet_query_id": {
+      "zh": "查询标识"
+    },
+    "batch_sheet_query_url": {
+      "zh": "提数地址"
+    },
+    "batch_sheet_sheet_id": {
+      "zh": "sheet序号",
+      "notes": [
+        "源系统注释：sheet序号(从0开始递增)"
+      ]
+    },
+    "batch_sheet_sheet_name": {
+      "zh": "sheet名称",
+      "notes": [
+        "源系统注释：sheet名称(与查询类型一致)"
+      ]
+    },
+    "batch_sheet_start_pos": {
+      "zh": "输出首行位置"
+    },
+    "batch_task_config_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "batch_task_config_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "batch_task_config_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "batch_task_config_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "batch_task_config_busi_type": {
+      "zh": "业务类型"
+    },
+    "batch_task_config_config_id": {
+      "zh": "配置ID"
+    },
+    "batch_task_config_page_size": {
+      "zh": "页大小"
+    },
+    "batch_task_config_query_id": {
+      "zh": "查询标识"
+    },
+    "batch_task_config_remark": {
+      "zh": "备注"
+    },
+    "batch_task_config_retry_max": {
+      "zh": "最大重试次数"
+    },
+    "batch_task_config_shard": {
+      "zh": "分片键",
+      "notes": [
+        "源系统注释：分片键，对应create_staff"
+      ]
+    },
+    "batch_task_config_task_priority": {
+      "zh": "优先级"
+    },
+    "batch_task_config_task_type": {
+      "zh": "任务类型",
+      "notes": [
+        "源系统注释：1 导出 2 受理 3 批量查询"
+      ]
+    },
+    "batch_task_config_thread_max": {
+      "zh": "任务最大线程数"
+    },
+    "batch_task_config_weight": {
+      "zh": "任务权重"
+    },
+    "batch_task_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "batch_task_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "batch_task_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "batch_task_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "batch_task_busi_type": {
+      "zh": "业务类型"
+    },
+    "batch_task_file_type": {
+      "zh": "文件类型"
+    },
+    "batch_task_finish_date": {
+      "zh": "完成时间"
+    },
+    "batch_task_ip_info": {
+      "zh": "操作IP"
+    },
+    "batch_task_refresh_date": {
+      "zh": "任务刷新时间"
+    },
+    "batch_task_remark": {
+      "zh": "备注"
+    },
+    "batch_task_result_fail": {
+      "zh": "失败数量"
+    },
+    "batch_task_result_file": {
+      "zh": "文件导出路径"
+    },
+    "batch_task_result_msg": {
+      "zh": "结果描述"
+    },
+    "batch_task_result_success": {
+      "zh": "成功数量"
+    },
+    "batch_task_result_total": {
+      "zh": "结果总条数"
+    },
+    "batch_task_retry_count": {
+      "zh": "重试次数",
+      "notes": [
+        "源系统注释：重试次数，默认是0，不大于任务配置重试次数"
+      ]
+    },
+    "batch_task_shard": {
+      "zh": "分片键",
+      "notes": [
+        "源系统注释：分片键，对应create_staff"
+      ]
+    },
+    "batch_task_start_date": {
+      "zh": "任务开始时间"
+    },
+    "batch_task_task_content": {
+      "zh": "任务内容",
+      "notes": [
+        "源系统注释：导入、批量查询是URL 导出是参数内容"
+      ]
+    },
+    "batch_task_task_id": {
+      "zh": "任务ID"
+    },
+    "batch_task_task_priority": {
+      "zh": "任务优先级",
+      "notes": [
+        "源系统注释：任务优先级 1 普通（默认） 2 高 3 紧急"
+      ]
+    },
+    "batch_task_task_result": {
+      "zh": "任务结果"
+    },
+    "batch_task_task_status": {
+      "zh": "任务状态",
+      "notes": [
+        "源系统注释：任务状态 1 已接受 2 处理中 3 处理完成 4 处理失败"
+      ]
+    },
+    "batch_task_task_type": {
+      "zh": "任务类型",
+      "notes": [
+        "源系统注释：任务类型"
+      ]
+    },
+    "batch_task_task_weight": {
+      "zh": "任务权重"
+    },
+    "batch_task_upload_file": {
+      "zh": "文件上传路径"
+    },
+    "batch_task_order_bat_num": {
+      "zh": "批量数量"
+    },
+    "batch_task_order_batch_task_id": {
+      "zh": "批量任务编号"
+    },
+    "batch_task_order_batch_task_nbr": {
+      "zh": "批量任务编码"
+    },
+    "batch_task_order_batch_template_id": {
+      "zh": "批量模板ID"
+    },
+    "batch_task_order_corp_id": {
+      "zh": "企业ID"
+    },
+    "batch_task_order_create_date": {
+      "zh": "创建时间"
+    },
+    "batch_task_order_create_staff": {
+      "zh": "创建人"
+    },
+    "batch_task_order_file_head": {
+      "zh": "文件头"
+    },
+    "batch_task_order_file_path": {
+      "zh": "文件路径"
+    },
+    "batch_task_order_lan_id": {
+      "zh": "地市ID"
+    },
+    "batch_task_order_mod_10": {
+      "zh": "模10"
+    },
+    "batch_task_order_mod_20": {
+      "zh": "模20"
+    },
+    "batch_task_order_mod_3": {
+      "zh": "模3"
+    },
+    "batch_task_order_mod_5": {
+      "zh": "模5"
+    },
+    "batch_task_order_mod_50": {
+      "zh": "模50"
+    },
+    "batch_task_order_pub_param": {
+      "zh": "公共参数"
+    },
+    "batch_task_order_realtime_flag": {
+      "zh": "实时标志"
+    },
+    "batch_task_order_region_id": {
+      "zh": "区域ID"
+    },
+    "batch_task_order_remark": {
+      "zh": "备注"
+    },
+    "batch_task_order_remark2": {
+      "zh": "备注2"
+    },
+    "batch_task_order_reserve_date": {
+      "zh": "保留日期"
+    },
+    "batch_task_order_sale_city_id": {
+      "zh": "销售城市ID"
+    },
+    "batch_task_order_shard": {
+      "zh": "分片"
+    },
+    "batch_task_order_status_cd": {
+      "zh": "状态"
+    },
+    "batch_task_order_status_date": {
+      "zh": "状态日期"
+    },
+    "batch_task_order_status_result": {
+      "zh": "状态结果"
+    },
+    "batch_task_order_update_date": {
+      "zh": "更新时间"
+    },
+    "batch_task_order_update_staff": {
+      "zh": "更新人"
+    },
+    "billing_recharge_log_acct_id": {
+      "zh": "账户ID"
+    },
+    "billing_recharge_log_amount": {
+      "zh": "充值金额"
+    },
+    "billing_recharge_log_bank_id": {
+      "zh": "银行信息ID"
+    },
+    "billing_recharge_log_cheque_no": {
+      "zh": "Emcp充值流水号"
+    },
+    "billing_recharge_log_code": {
+      "zh": "计费接口返回码"
+    },
+    "billing_recharge_log_create_date": {
+      "zh": "充值开始时间"
+    },
+    "billing_recharge_log_icc_id": {
+      "zh": "卡ICCID"
+    },
+    "billing_recharge_log_id": {
+      "zh": "自增主键ID"
+    },
+    "billing_recharge_log_message": {
+      "zh": "计费接口返回信息"
+    },
+    "billing_recharge_log_state": {
+      "zh": "充值状态",
+      "notes": [
+        "源系统注释：充值状态：0：初始  1完成 2错单"
+      ]
+    },
+    "billing_recharge_log_state_date": {
+      "zh": "充值完成时间"
+    },
+    "billing_recharge_log_system_type": {
+      "zh": "业务类型"
+    },
+    "billing_recharge_log_transaction_id": {
+      "zh": "订购流水号"
+    },
+    "billing_recharge_log_transfer_date": {
+      "zh": "充值时间"
+    },
+    "bulletin_bulletin_type": {
+      "notes": [
+        "源系统注释：公告类型，0-企业公告，只支持0"
+      ]
+    },
+    "bulletin_publish_type": {
+      "notes": [
+        "源系统注释：发布类型，0-所有人，1-普通账号，目前只支持0-所有人"
+      ]
+    },
+    "bulletin_status_cd": {
+      "notes": [
+        "源系统注释：状态，999-待审核，1000-有效，2000-无效，2100-撤销，2200-删除"
+      ]
+    },
+    "bulletin_top": {
+      "notes": [
+        "源系统注释：是否置顶，预留"
+      ]
+    },
+    "bbc_offer_accu_cfg_accu_type_id": {
+      "zh": "累积量类型ID"
+    },
+    "bbc_offer_accu_cfg_accu_type_name": {
+      "zh": "累积量类型名称"
+    },
+    "bbc_offer_accu_cfg_cycle_type_name": {
+      "zh": "周期类型名称"
+    },
+    "bbc_offer_accu_cfg_default_value": {
+      "zh": "默认值"
+    },
+    "bbc_offer_accu_cfg_id": {
+      "zh": "主键ID"
+    },
+    "bbc_offer_accu_cfg_offer_name": {
+      "zh": "套餐名"
+    },
+    "bbc_offer_accu_cfg_rn": {
+      "zh": "套内套外标识",
+      "notes": [
+        "源系统注释：1：套内，2：套外"
+      ]
+    },
+    "bbc_offer_accu_cfg_tag": {
+      "zh": "类型"
+    },
+    "bbc_offer_accu_cfg_hasOffer__column": {
+      "zh": "套餐ID"
+    },
+    "bulletin_rcv_obj_rel_bulletin_obj_rel_id": {
+      "zh": "公告接收对象ID"
+    },
+    "bulletin_rcv_obj_rel_create_staff": {
+      "zh": "创建人"
+    },
+    "bulletin_rcv_obj_rel_create_time": {
+      "zh": "创建时间"
+    },
+    "bulletin_rcv_obj_rel_rcv_name": {
+      "zh": "接收对象名称"
+    },
+    "bulletin_rcv_obj_rel_rcv_type": {
+      "zh": "接收对象类型"
+    },
+    "bulletin_rcv_obj_rel_recive_obj_id": {
+      "zh": "接收对象标识"
+    },
+    "bulletin_rcv_obj_rel_remark": {
+      "zh": "备注"
+    },
+    "bulletin_rcv_obj_rel_remark1": {
+      "zh": "备注1"
+    },
+    "bulletin_rcv_obj_rel_remark2": {
+      "zh": "备注2"
+    },
+    "bulletin_rcv_obj_rel_remark3": {
+      "zh": "备注3"
+    },
+    "bulletin_rcv_obj_rel_remark4": {
+      "zh": "备注4"
+    },
+    "bulletin_rcv_obj_rel_remark5": {
+      "zh": "备注5"
+    },
+    "bulletin_rcv_obj_rel_status_cd": {
+      "zh": "状态"
+    },
+    "bulletin_rcv_obj_rel_status_date": {
+      "zh": "状态变更时间"
+    },
+    "bulletin_rcv_obj_rel_update_staff": {
+      "zh": "更新人"
+    },
+    "bulletin_rcv_obj_rel_update_time": {
+      "zh": "更新时间"
+    },
+    "bulletin_rcv_obj_rel_hasBulletin__column": {
+      "zh": "公告ID"
+    },
+    "card_info_push_record_ac": {
+      "zh": "AC码"
+    },
+    "card_info_push_record_create_date": {
+      "zh": "创建时间"
+    },
+    "card_info_push_record_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "card_info_push_record_iccid": {
+      "zh": "ICCID"
+    },
+    "card_info_push_record_id": {
+      "zh": "主键ID"
+    },
+    "card_info_push_record_push_date": {
+      "zh": "推送时间"
+    },
+    "card_info_push_record_push_msg": {
+      "zh": "推送报文"
+    },
+    "card_info_push_record_push_result": {
+      "zh": "响应结果"
+    },
+    "card_info_push_record_push_status": {
+      "zh": "推送状态",
+      "notes": [
+        "源系统注释：推送状态：0：未推送  1已推送  2推送失败"
+      ]
+    },
+    "card_info_push_record_retry_time": {
+      "zh": "重试次数",
+      "notes": [
+        "源系统注释：重试次数-默认最多重试3次"
+      ]
+    },
+    "card_info_push_record_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "card_info_push_record_type": {
+      "zh": "推送类型",
+      "notes": [
+        "源系统注释：推送类型：1.同步长安eSIM-AC码信息"
+      ]
+    },
+    "busi_entry_rstr_address_id": {
+      "zh": "供应商ID",
+      "notes": [
+        "源系统注释：供应商id，默认 0通用"
+      ]
+    },
+    "busi_entry_rstr_busi_entry_rstr_id": {
+      "zh": "业务入口限制标识"
+    },
+    "busi_entry_rstr_create_date": {
+      "zh": "记录创建时间"
+    },
+    "busi_entry_rstr_create_staff": {
+      "zh": "创建员工"
+    },
+    "busi_entry_rstr_eff_date": {
+      "zh": "记录生效时间"
+    },
+    "busi_entry_rstr_exp_date": {
+      "zh": "记录失效时间"
+    },
+    "busi_entry_rstr_ext_cust_id": {
+      "zh": "外部供应商ID",
+      "notes": [
+        "源系统注释：外部供应商id,默认0通用"
+      ]
+    },
+    "busi_entry_rstr_obj_id": {
+      "zh": "对象标识"
+    },
+    "busi_entry_rstr_obj_name": {
+      "zh": "对象名称"
+    },
+    "busi_entry_rstr_obj_type": {
+      "zh": "对象类型"
+    },
+    "busi_entry_rstr_oper_type": {
+      "zh": "操作入口类型"
+    },
+    "busi_entry_rstr_remark": {
+      "zh": "备注"
+    },
+    "busi_entry_rstr_status_cd": {
+      "zh": "状态"
+    },
+    "busi_entry_rstr_status_date": {
+      "zh": "记录状态时间"
+    },
+    "busi_entry_rstr_update_date": {
+      "zh": "记录修改时间"
+    },
+    "busi_entry_rstr_update_staff": {
+      "zh": "修改员工"
+    },
+    "busi_entry_rstr_use_cust_id": {
+      "zh": "终端客户ID",
+      "notes": [
+        "源系统注释：终端客户id，默认0 通用"
+      ]
+    },
+    "busi_entry_rstr_hasOffer__column": {
+      "zh": "主套餐标识"
+    },
+    "busi_entry_rstr_hasServiceOffer__column": {
+      "zh": "服务标识"
+    },
+    "busi_attr_link_rela_a_attr_id": {
+      "zh": "源属性ID"
+    },
+    "busi_attr_link_rela_a_attr_value": {
+      "zh": "源属性值"
+    },
+    "busi_attr_link_rela_a_id": {
+      "zh": "源对象ID"
+    },
+    "busi_attr_link_rela_a_type": {
+      "zh": "源对象类型",
+      "notes": [
+        "源系统注释：1000:销售品 2000:产品"
+      ]
+    },
+    "busi_attr_link_rela_busi_attr_link_rela_id": {
+      "zh": "二次业务属性关联ID"
+    },
+    "busi_attr_link_rela_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "busi_attr_link_rela_ext_cust_id": {
+      "zh": "外部客户ID"
+    },
+    "busi_attr_link_rela_is_display": {
+      "zh": "是否显示"
+    },
+    "busi_attr_link_rela_is_edit": {
+      "zh": "是否可编辑"
+    },
+    "busi_attr_link_rela_is_null": {
+      "zh": "是否为空"
+    },
+    "busi_attr_link_rela_remark": {
+      "zh": "备注"
+    },
+    "busi_attr_link_rela_shard1": {
+      "zh": "分片键1",
+      "notes": [
+        "源系统注释：分片键1，固定值-1。"
+      ]
+    },
+    "busi_attr_link_rela_shard2": {
+      "zh": "分片键2",
+      "notes": [
+        "源系统注释：分片键2，固定值-1。"
+      ]
+    },
+    "busi_attr_link_rela_status_cd": {
+      "zh": "状态"
+    },
+    "busi_attr_link_rela_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "busi_attr_link_rela_tenant_id": {
+      "zh": "租户标识"
+    },
+    "busi_attr_link_rela_z_attr_id": {
+      "zh": "目标属性ID"
+    },
+    "busi_attr_link_rela_z_attr_value": {
+      "zh": "目标属性值"
+    },
+    "busi_attr_link_rela_z_default_value": {
+      "zh": "目标默认值"
+    },
+    "busi_attr_link_rela_z_id": {
+      "zh": "目标对象ID"
+    },
+    "busi_attr_link_rela_z_type": {
+      "zh": "目标对象类型",
+      "notes": [
+        "源系统注释：1000:销售品 2000:产品"
+      ]
+    },
+    "busi_attr_link_rela_hasServiceOffer__column": {
+      "zh": "服务ID"
+    },
+    "busi_entry_rstr_template_attr_id": {
+      "zh": "属性标识"
+    },
+    "busi_entry_rstr_template_attr_name": {
+      "zh": "属性名称"
+    },
+    "busi_entry_rstr_template_attr_value": {
+      "zh": "属性值"
+    },
+    "busi_entry_rstr_template_busi_entry_rstr_template_id": {
+      "zh": "业务入口模板标识"
+    },
+    "busi_entry_rstr_template_create_date": {
+      "zh": "记录创建时间"
+    },
+    "busi_entry_rstr_template_create_staff": {
+      "zh": "记录创建员工"
+    },
+    "busi_entry_rstr_template_data_type": {
+      "zh": "值类型",
+      "notes": [
+        "源系统注释：值类型 1 新增 2 回填 默认 1"
+      ]
+    },
+    "busi_entry_rstr_template_filter_id": {
+      "zh": "查询资料条件"
+    },
+    "busi_entry_rstr_template_filter_value": {
+      "zh": "查询资料条件值"
+    },
+    "busi_entry_rstr_template_obj_group": {
+      "zh": "对象分组"
+    },
+    "busi_entry_rstr_template_obj_id": {
+      "zh": "对象标识"
+    },
+    "busi_entry_rstr_template_obj_name": {
+      "zh": "对象名称"
+    },
+    "busi_entry_rstr_template_obj_type": {
+      "zh": "对象类型",
+      "notes": [
+        "源系统注释：对象类型 1000=主套餐类 1001=主套餐属性类 1200=附属套餐类 1201=附属套餐属性类 1300=接入产品类 1301=接入产品属性类 1500=功能产品类 1501=功能产品属性类"
+      ]
+    },
+    "busi_entry_rstr_template_oper_type": {
+      "zh": "操作方式",
+      "notes": [
+        "源系统注释：订购配置1000，退订配置1100，修改配置1200"
+      ]
+    },
+    "busi_entry_rstr_template_remark": {
+      "zh": "备注"
+    },
+    "busi_entry_rstr_template_status_cd": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态 1000有效 1100无效"
+      ]
+    },
+    "busi_entry_rstr_template_status_date": {
+      "zh": "记录状态时间"
+    },
+    "busi_entry_rstr_template_update_date": {
+      "zh": "记录修改时间"
+    },
+    "busi_entry_rstr_template_update_staff": {
+      "zh": "记录修改员工"
+    },
+    "busi_entry_rstr_template_hasBusiEntryRstr__column": {
+      "zh": "业务入口限制标识"
+    },
+    "cmp_batch_template_batch_type": {
+      "zh": "批量类型"
+    },
+    "cmp_batch_template_create_date": {
+      "zh": "创建时间"
+    },
+    "cmp_batch_template_create_staff": {
+      "zh": "创建人"
+    },
+    "cmp_batch_template_display_flag": {
+      "zh": "前端是否显示"
+    },
+    "cmp_batch_template_field1": {
+      "zh": "预留字段1"
+    },
+    "cmp_batch_template_field2": {
+      "zh": "预留字段2"
+    },
+    "cmp_batch_template_field3": {
+      "zh": "预留字段3"
+    },
+    "cmp_batch_template_head_row_number": {
+      "zh": "表头占用行数"
+    },
+    "cmp_batch_template_status_cd": {
+      "zh": "状态"
+    },
+    "cmp_batch_template_status_date": {
+      "zh": "状态时间"
+    },
+    "cmp_batch_template_sys_source": {
+      "zh": "查询系统来源"
+    },
+    "cmp_batch_template_tmpl_code": {
+      "zh": "模板编码"
+    },
+    "cmp_batch_template_tmpl_desc": {
+      "zh": "模板描述"
+    },
+    "cmp_batch_template_tmpl_id": {
+      "zh": "模板id"
+    },
+    "cmp_batch_template_tmpl_name": {
+      "zh": "模板名称"
+    },
+    "cmp_batch_template_update_date": {
+      "zh": "更新时间"
+    },
+    "cmp_batch_template_update_staff": {
+      "zh": "更新人"
+    },
+    "cmp_mts_offer_config_cmp_offer_id": {
+      "zh": "CMP销售品ID"
+    },
+    "cmp_mts_offer_config_create_staff": {
+      "zh": "创建人"
+    },
+    "cmp_mts_offer_config_create_time": {
+      "zh": "创建时间"
+    },
+    "cmp_mts_offer_config_crm_offer_id": {
+      "zh": "CRM销售品ID"
+    },
+    "cmp_mts_offer_config_crm_offer_name": {
+      "zh": "CRM套餐名称"
+    },
+    "cmp_mts_offer_config_id": {
+      "zh": "主键"
+    },
+    "cmp_mts_offer_config_remark": {
+      "zh": "备注"
+    },
+    "cmp_mts_offer_config_supplier_offer_id": {
+      "zh": "供应商套餐ID"
+    },
+    "cmp_mts_offer_config_update_staff": {
+      "zh": "更新人"
+    },
+    "cmp_mts_offer_config_update_time": {
+      "zh": "更新时间"
+    },
+    "cmp_mts_offer_config_use_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "cmp_battmpl_field_action_trans": {
+      "zh": "业务转换规则",
+      "notes": [
+        "源系统注释：业务转换规则字段用于记录当前模板对应字段是否涉及业务转换，业务转换即通过excel录入字段类型转换成对应的服务提供标识，例如达量断网业务，excel录入的action字段为，表示新增，2表示修改，3表示删除，则该字段配置为 1=1031000116#2=1031000118#3=1031000118"
+      ]
+    },
+    "cmp_battmpl_field_create_date": {
+      "zh": "创建时间"
+    },
+    "cmp_battmpl_field_create_staff": {
+      "zh": "创建人"
+    },
+    "cmp_battmpl_field_default_value": {
+      "zh": "默认值"
+    },
+    "cmp_battmpl_field_field_id": {
+      "zh": "字段ID"
+    },
+    "cmp_battmpl_field_field_index": {
+      "zh": "字段排序"
+    },
+    "cmp_battmpl_field_is_default": {
+      "zh": "是否默认"
+    },
+    "cmp_battmpl_field_is_needed": {
+      "zh": "是否需要"
+    },
+    "cmp_battmpl_field_is_nullable": {
+      "zh": "是否为空"
+    },
+    "cmp_battmpl_field_status_cd": {
+      "zh": "状态编码"
+    },
+    "cmp_battmpl_field_status_date": {
+      "zh": "状态时间"
+    },
+    "cmp_battmpl_field_tmpl_field_id": {
+      "zh": "模板字段ID"
+    },
+    "cmp_battmpl_field_tmpl_id": {
+      "zh": "模板ID"
+    },
+    "cmp_battmpl_field_update_date": {
+      "zh": "更新时间"
+    },
+    "cmp_battmpl_field_update_staff": {
+      "zh": "更新人"
+    },
+    "cmp_webbing_offer_config_apn": {
+      "zh": "APN"
+    },
+    "cmp_webbing_offer_config_cmp_offer_id": {
+      "zh": "CMP销售品ID"
+    },
+    "cmp_webbing_offer_config_create_staff": {
+      "zh": "创建人"
+    },
+    "cmp_webbing_offer_config_create_time": {
+      "zh": "创建时间"
+    },
+    "cmp_webbing_offer_config_crm_offer_id": {
+      "zh": "CRM销售品ID"
+    },
+    "cmp_webbing_offer_config_crm_offer_name": {
+      "zh": "CRM套餐名称"
+    },
+    "cmp_webbing_offer_config_id": {
+      "zh": "主键"
+    },
+    "cmp_webbing_offer_config_remark": {
+      "zh": "备注"
+    },
+    "cmp_webbing_offer_config_supplier_offer_id": {
+      "zh": "供应商套餐ID"
+    },
+    "cmp_webbing_offer_config_update_staff": {
+      "zh": "更新人"
+    },
+    "cmp_webbing_offer_config_update_time": {
+      "zh": "更新时间"
+    },
+    "cmp_webbing_offer_config_use_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "cmp_yoocar_offer_config_cmp_offer_id": {
+      "zh": "CMP销售品ID"
+    },
+    "cmp_yoocar_offer_config_country_code": {
+      "zh": "国家代码"
+    },
+    "cmp_yoocar_offer_config_create_staff": {
+      "zh": "创建人"
+    },
+    "cmp_yoocar_offer_config_create_time": {
+      "zh": "创建时间"
+    },
+    "cmp_yoocar_offer_config_crm_offer_id": {
+      "zh": "CRM销售品ID",
+      "notes": [
+        "源系统注释：\"IOTC-CRM系统销售品ID\""
+      ]
+    },
+    "cmp_yoocar_offer_config_crm_offer_name": {
+      "zh": "CRM套餐名称"
+    },
+    "cmp_yoocar_offer_config_id": {
+      "zh": "主键"
+    },
+    "cmp_yoocar_offer_config_remark": {
+      "zh": "备注"
+    },
+    "cmp_yoocar_offer_config_supplier_offer_id": {
+      "zh": "供应商套餐ID"
+    },
+    "cmp_yoocar_offer_config_update_staff": {
+      "zh": "更新人"
+    },
+    "cmp_yoocar_offer_config_update_time": {
+      "zh": "更新时间"
+    },
+    "cmp_yoocar_offer_config_use_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "data_push_sftp_config_create_date": {
+      "zh": "创建时间"
+    },
+    "data_push_sftp_config_create_staff": {
+      "zh": "创建员工标识"
+    },
+    "data_push_sftp_config_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "data_push_sftp_config_push_file_header": {
+      "zh": "推送文件表头"
+    },
+    "data_push_sftp_config_push_file_type": {
+      "zh": "推送文件类型"
+    },
+    "data_push_sftp_config_push_type": {
+      "zh": "推送类型"
+    },
+    "data_push_sftp_config_record_id": {
+      "zh": "主键ID"
+    },
+    "data_push_sftp_config_remark": {
+      "zh": "备注信息"
+    },
+    "data_push_sftp_config_remark1": {
+      "zh": "备注信息1"
+    },
+    "data_push_sftp_config_sftp_info": {
+      "zh": "SFTP配置信息"
+    },
+    "data_push_sftp_config_status_cd": {
+      "zh": "记录状态",
+      "notes": [
+        "源系统注释：记录状态,1000有效,其他无效"
+      ]
+    },
+    "data_push_sftp_config_update_date": {
+      "zh": "修改时间"
+    },
+    "data_push_sftp_config_update_staff": {
+      "zh": "修改员工标识"
+    },
+    "esim_cmp_manage_card_create_date": {
+      "zh": "创建时间"
+    },
+    "esim_cmp_manage_card_create_user": {
+      "zh": "创建人"
+    },
+    "esim_cmp_manage_card_direction": {
+      "zh": "使用方向"
+    },
+    "esim_cmp_manage_card_eid": {
+      "zh": "EID"
+    },
+    "esim_cmp_manage_card_iccid": {
+      "zh": "卡ICCID"
+    },
+    "esim_cmp_manage_card_msisdn": {
+      "zh": "卡号码"
+    },
+    "esim_cmp_manage_card_oimsi": {
+      "zh": "卡IMSI"
+    },
+    "esim_cmp_manage_card_profile_type": {
+      "zh": "卡类型",
+      "notes": [
+        "源系统注释：类型"
+      ]
+    },
+    "esim_cmp_manage_card_record_id": {
+      "zh": "主键"
+    },
+    "esim_cmp_manage_card_remark": {
+      "zh": "备注"
+    },
+    "esim_cmp_manage_card_status_cd": {
+      "zh": "卡状态",
+      "notes": [
+        "源系统注释：状态 0:未使用 1:已使用"
+      ]
+    },
+    "esim_cmp_manage_card_supplier_id": {
+      "zh": "代管供应商ID"
+    },
+    "esim_cmp_manage_card_sync_time": {
+      "zh": "同步时间"
+    },
+    "esim_cmp_manage_card_update_date": {
+      "zh": "更新时间"
+    },
+    "esim_cmp_manage_card_update_user": {
+      "zh": "更新人"
+    },
+    "esim_cmp_manage_card_use_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "esim_record_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "esim_record_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "esim_record_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "esim_record_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "esim_record_async_req_content": {
+      "zh": "异步请求报文"
+    },
+    "esim_record_callback_result": {
+      "zh": "回调客户结果"
+    },
+    "esim_record_callback_url": {
+      "zh": "推送地址"
+    },
+    "esim_record_e_id": {
+      "zh": "eSIM卡标识"
+    },
+    "esim_record_iccid": {
+      "zh": "卡ICCID"
+    },
+    "esim_record_imei": {
+      "zh": "设备IMEI"
+    },
+    "esim_record_oper_result": {
+      "zh": "操作结果"
+    },
+    "esim_record_record_id": {
+      "zh": "记录ID"
+    },
+    "esim_record_remark": {
+      "zh": "记录备注"
+    },
+    "esim_record_req_type": {
+      "zh": "请求类型",
+      "notes": [
+        "源系统注释：请求类型 0 Profile下载操作请求 1 Profile启用/禁用/删除操作请求 2 EID状态同步通知"
+      ]
+    },
+    "esim_record_seed_status": {
+      "zh": "种子号状态",
+      "notes": [
+        "源系统注释：种子号状态: 0 非种子号; 1 种子号"
+      ]
+    },
+    "esim_record_sequence_num": {
+      "zh": "交易流水号"
+    },
+    "esim_record_sync_req_content": {
+      "zh": "同步请求报文"
+    },
+    "esim_record_sync_result_code": {
+      "zh": "同步响应状态码"
+    },
+    "esim_record_sync_result_data": {
+      "zh": "同步响应内容"
+    },
+    "esim_record_sync_result_desc": {
+      "zh": "同步响应状态描述"
+    },
+    "esim_record_sync_time": {
+      "zh": "最后同步时间"
+    },
+    "esim_record_task_id": {
+      "zh": "任务ID"
+    },
+    "gw_user_app_key": {
+      "zh": "AppKey"
+    },
+    "gw_user_auth_type": {
+      "zh": "鉴权类型"
+    },
+    "gw_user_bind_use_cust_id": {
+      "zh": "绑定企业用户ID集合"
+    },
+    "gw_user_create_date": {
+      "zh": "创建时间"
+    },
+    "gw_user_create_user": {
+      "zh": "创建人"
+    },
+    "gw_user_gw_user_description": {
+      "zh": "自定义名称"
+    },
+    "gw_user_gw_user_id": {
+      "zh": "网关账号ID"
+    },
+    "gw_user_gw_user_name": {
+      "zh": "网关账号名称"
+    },
+    "gw_user_order_source": {
+      "zh": "订单来源"
+    },
+    "gw_user_record_id": {
+      "zh": "主键"
+    },
+    "gw_user_remark": {
+      "zh": "备注"
+    },
+    "gw_user_secret_key": {
+      "zh": "密钥"
+    },
+    "gw_user_status": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态（ON-启用，OFF-禁用）"
+      ]
+    },
+    "gw_user_update_date": {
+      "zh": "变更时间"
+    },
+    "gw_user_update_user": {
+      "zh": "修改人"
+    },
+    "gw_user_user_id": {
+      "zh": "绑定账号"
+    },
+    "gw_user_user_type": {
+      "zh": "用户类型",
+      "notes": [
+        "源系统注释：用户类型：1-企业用户(默认)，2-平台用户"
+      ]
+    },
+    "iotc_cmp_api_log_app_key": {
+      "zh": "调用方APP_KEY"
+    },
+    "iotc_cmp_api_log_class_name": {
+      "zh": "类名"
+    },
+    "iotc_cmp_api_log_code": {
+      "zh": "返回码"
+    },
+    "iotc_cmp_api_log_end_date": {
+      "zh": "执行结束时间"
+    },
+    "iotc_cmp_api_log_id": {
+      "zh": "日志主键ID"
+    },
+    "iotc_cmp_api_log_input_params": {
+      "zh": "方法入参"
+    },
+    "iotc_cmp_api_log_kong_request_id": {
+      "zh": "网关请求ID"
+    },
+    "iotc_cmp_api_log_message": {
+      "zh": "返回信息"
+    },
+    "iotc_cmp_api_log_method_name": {
+      "zh": "方法名"
+    },
+    "iotc_cmp_api_log_obj_num": {
+      "zh": "关键入参"
+    },
+    "iotc_cmp_api_log_output_params": {
+      "zh": "方法出参"
+    },
+    "iotc_cmp_api_log_request_id": {
+      "zh": "请求唯一标识"
+    },
+    "iotc_cmp_api_log_result": {
+      "zh": "业务核心结果"
+    },
+    "iotc_cmp_api_log_start_date": {
+      "zh": "执行开始时间"
+    },
+    "esim_inst_create_date": {
+      "zh": "创建时间"
+    },
+    "esim_inst_create_user": {
+      "zh": "创建人"
+    },
+    "esim_inst_direction": {
+      "zh": "使用方向"
+    },
+    "esim_inst_eid": {
+      "zh": "EID"
+    },
+    "esim_inst_iccid": {
+      "zh": "卡ICCID"
+    },
+    "esim_inst_imsi": {
+      "zh": "卡IMSI"
+    },
+    "esim_inst_msisdn": {
+      "zh": "卡号码"
+    },
+    "esim_inst_profile_type": {
+      "zh": "卡类型"
+    },
+    "esim_inst_record_id": {
+      "zh": "主键"
+    },
+    "esim_inst_remark": {
+      "zh": "备注"
+    },
+    "esim_inst_status_cd": {
+      "zh": "状态"
+    },
+    "esim_inst_update_date": {
+      "zh": "更新时间"
+    },
+    "esim_inst_update_user": {
+      "zh": "更新人"
+    },
+    "menu_remark1": {
+      "notes": [
+        "源系统注释：备注1，预留字段，初始化为0，0-非独立菜单，1-独立菜单(不在左侧菜单列表出现的菜单，如下载管理在右上角)"
+      ]
+    },
+    "mts_auth_info_address_id": {
+      "zh": "地址ID"
+    },
+    "mts_auth_info_birth_id": {
+      "zh": "出生日期ID"
+    },
+    "mts_auth_info_config_id": {
+      "zh": "配置主键"
+    },
+    "mts_auth_info_contact_phone_num_id": {
+      "zh": "联系电话ID"
+    },
+    "mts_auth_info_create_staff": {
+      "zh": "创建人"
+    },
+    "mts_auth_info_create_time": {
+      "zh": "创建时间"
+    },
+    "mts_auth_info_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "mts_auth_info_cust_name": {
+      "zh": "终端客户名称"
+    },
+    "mts_auth_info_ext_cust_id": {
+      "zh": "外部客户标识"
+    },
+    "mts_auth_info_id_num_id": {
+      "zh": "身份证号ID"
+    },
+    "mts_auth_info_remark": {
+      "zh": "备注"
+    },
+    "mts_auth_info_remark1": {
+      "zh": "备注1",
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "mts_auth_info_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "mts_auth_info_supplier_name": {
+      "zh": "供应商名称"
+    },
+    "mts_auth_info_surname_id": {
+      "zh": "姓名ID"
+    },
+    "mts_auth_info_tbox_manufacturer_id": {
+      "zh": "Tbox制造商ID"
+    },
+    "mts_auth_info_update_staff": {
+      "zh": "更新人"
+    },
+    "mts_auth_info_update_time": {
+      "zh": "更新时间"
+    },
+    "mts_auth_info_vehicle_id_num_id": {
+      "zh": "车辆识别号ID"
+    },
+    "offer_rel_role_create_date": {
+      "zh": "创建时间"
+    },
+    "offer_rel_role_create_staff": {
+      "zh": "创建人"
+    },
+    "offer_rel_role_crt_version": {
+      "zh": "创建版本号"
+    },
+    "offer_rel_role_disp_order": {
+      "zh": "显示顺序"
+    },
+    "offer_rel_role_manage_region_id": {
+      "zh": "管理区域ID"
+    },
+    "offer_rel_role_max_num": {
+      "zh": "角色数量上限"
+    },
+    "offer_rel_role_min_num": {
+      "zh": "角色数量下限"
+    },
+    "offer_rel_role_par_role_id": {
+      "zh": "上级角色ID"
+    },
+    "offer_rel_role_remark": {
+      "zh": "备注"
+    },
+    "offer_rel_role_role_cd": {
+      "zh": "角色编码"
+    },
+    "offer_rel_role_role_id": {
+      "zh": "角色主键"
+    },
+    "offer_rel_role_role_name": {
+      "zh": "角色名称"
+    },
+    "offer_rel_role_shard1": {
+      "zh": "分片键1"
+    },
+    "offer_rel_role_shard2": {
+      "zh": "分片键2"
+    },
+    "offer_rel_role_status_cd": {
+      "zh": "状态"
+    },
+    "offer_rel_role_status_date": {
+      "zh": "状态时间"
+    },
+    "offer_rel_role_tenant_id": {
+      "zh": "租户ID"
+    },
+    "offer_rel_role_update_date": {
+      "zh": "更新时间"
+    },
+    "offer_rel_role_update_staff": {
+      "zh": "更新人"
+    },
+    "offer_rel_role_use_version": {
+      "zh": "使用版本"
+    },
+    "offer_prod_rel_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "offer_prod_rel_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "offer_prod_rel_CRT_VERSION": {
+      "zh": "创建版本号"
+    },
+    "offer_prod_rel_REMARK": {
+      "zh": "备注"
+    },
+    "offer_prod_rel_SHARD1": {
+      "zh": "分片键1"
+    },
+    "offer_prod_rel_SHARD2": {
+      "zh": "分片键2"
+    },
+    "offer_prod_rel_STATUS_DATE": {
+      "zh": "状态时间"
+    },
+    "offer_prod_rel_TENANT_ID": {
+      "zh": "租户ID"
+    },
+    "offer_prod_rel_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "offer_prod_rel_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "offer_prod_rel_USE_VERSION": {
+      "zh": "使用版本"
+    },
+    "offer_prod_rel_apply_region_id": {
+      "zh": "适用区域标识"
+    },
+    "offer_prod_rel_componet_type_cd": {
+      "zh": "计费角色ID"
+    },
+    "offer_prod_rel_eff_date": {
+      "zh": "生效时间"
+    },
+    "offer_prod_rel_exp_date": {
+      "zh": "失效时间"
+    },
+    "offer_prod_rel_offer_prod_rel_id": {
+      "zh": "销售品产品关联主键"
+    },
+    "offer_prod_rel_par_offer_prod_rel_id": {
+      "zh": "父销售品产品关联ID"
+    },
+    "offer_prod_rel_prod_exist_type": {
+      "zh": "产品入网限制类型",
+      "notes": [
+        "源系统注释：标识产品入网限制，1000:新装  1100:在用 1200:新装&在用"
+      ]
+    },
+    "offer_prod_rel_prod_id": {
+      "zh": "产品ID"
+    },
+    "offer_prod_rel_rel_type": {
+      "zh": "关系类型",
+      "notes": [
+        "源系统注释：关系类型   1000：构成 1100：使用"
+      ]
+    },
+    "offer_prod_rel_status_cd": {
+      "zh": "状态"
+    },
+    "offer_prod_rel_hasOffer__column": {
+      "zh": "销售品标识"
+    },
+    "offer_prod_rel_hasRole__column": {
+      "zh": "角色标识"
+    },
+    "offer_sku_attr_attr_id": {
+      "zh": "属性ID",
+      "notes": [
+        "源系统注释：88220"
+      ]
+    },
+    "offer_sku_attr_attr_value": {
+      "zh": "属性值"
+    },
+    "offer_sku_attr_sku_id": {
+      "zh": "SKU ID"
+    },
+    "offer_sku_create_date": {
+      "zh": "创建时间"
+    },
+    "offer_sku_cust_id": {
+      "zh": "终端客户"
+    },
+    "offer_sku_offer_id": {
+      "zh": "套餐标识"
+    },
+    "offer_sku_offer_name": {
+      "zh": "套餐名称"
+    },
+    "offer_sku_push_code": {
+      "zh": "响应码"
+    },
+    "offer_sku_push_date": {
+      "zh": "推送时间"
+    },
+    "offer_sku_push_message": {
+      "zh": "响应消息"
+    },
+    "offer_sku_sku_id": {
+      "zh": "主键"
+    },
+    "offer_sku_state": {
+      "zh": "推送状态"
+    },
+    "offer_sku_supplier_id": {
+      "zh": "供应商"
+    },
+    "offer_sku_tenant_id": {
+      "zh": "车型"
+    },
+    "offer_rel_rely_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "offer_rel_rely_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "offer_rel_rely_CRT_VERSION": {
+      "zh": "创建版本号"
+    },
+    "offer_rel_rely_DISP_ORDER": {
+      "zh": "显示顺序"
+    },
+    "offer_rel_rely_REMARK": {
+      "zh": "备注"
+    },
+    "offer_rel_rely_SHARD1": {
+      "zh": "分片键1"
+    },
+    "offer_rel_rely_SHARD2": {
+      "zh": "分片键2"
+    },
+    "offer_rel_rely_STATUS_DATE": {
+      "zh": "状态时间"
+    },
+    "offer_rel_rely_TENANT_ID": {
+      "zh": "租户ID"
+    },
+    "offer_rel_rely_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "offer_rel_rely_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "offer_rel_rely_USE_VERSION": {
+      "zh": "使用版本"
+    },
+    "offer_rel_rely_a_offer_id": {
+      "zh": "A端销售品标识"
+    },
+    "offer_rel_rely_address_id": {
+      "zh": "供应商ID",
+      "notes": [
+        "源系统注释：供应商id 默认0表示通用"
+      ]
+    },
+    "offer_rel_rely_apply_region_id": {
+      "zh": "适用区域范围"
+    },
+    "offer_rel_rely_channel": {
+      "zh": "渠道"
+    },
+    "offer_rel_rely_eff_date": {
+      "zh": "生效时间"
+    },
+    "offer_rel_rely_exp_date": {
+      "zh": "失效时间"
+    },
+    "offer_rel_rely_ext_cust_id": {
+      "zh": "外部客户编码",
+      "notes": [
+        "源系统注释：外部客户编码 默认0表示通用"
+      ]
+    },
+    "offer_rel_rely_limit_count_id": {
+      "zh": "限制数量标识"
+    },
+    "offer_rel_rely_offer_rel_id": {
+      "zh": "销售品关系主键"
+    },
+    "offer_rel_rely_rel_type": {
+      "zh": "关系类型"
+    },
+    "offer_rel_rely_status_cd": {
+      "zh": "状态"
+    },
+    "offer_rel_rely_use_cust_id": {
+      "zh": "终端客户ID",
+      "notes": [
+        "源系统注释：终端客户id 默认0表示通用"
+      ]
+    },
+    "offer_rel_rely_z_offer_id": {
+      "zh": "Z端销售品标识"
+    },
+    "offer_rel_rely_hasRole__column": {
+      "zh": "角色标识"
+    },
+    "offer_serv_priv_cfg_address_id": {
+      "zh": "供应商ID",
+      "notes": [
+        "源系统注释：供应商id 默认0表示通用"
+      ]
+    },
+    "offer_serv_priv_cfg_apply_region_id": {
+      "zh": "区域ID"
+    },
+    "offer_serv_priv_cfg_channel": {
+      "zh": "渠道"
+    },
+    "offer_serv_priv_cfg_create_date": {
+      "zh": "创建时间"
+    },
+    "offer_serv_priv_cfg_create_staff": {
+      "zh": "创建工号"
+    },
+    "offer_serv_priv_cfg_crt_version": {
+      "zh": "创建版本号"
+    },
+    "offer_serv_priv_cfg_eff_date": {
+      "zh": "生效时间"
+    },
+    "offer_serv_priv_cfg_exp_date": {
+      "zh": "失效时间"
+    },
+    "offer_serv_priv_cfg_ext_cust_id": {
+      "zh": "外部客户编码",
+      "notes": [
+        "源系统注释：外部客户编码 默认0表示通用"
+      ]
+    },
+    "offer_serv_priv_cfg_obj_id": {
+      "zh": "对象ID"
+    },
+    "offer_serv_priv_cfg_obj_type": {
+      "zh": "对象类型"
+    },
+    "offer_serv_priv_cfg_offer_serv_priv_cfg_id": {
+      "zh": "销售品主服务配置ID"
+    },
+    "offer_serv_priv_cfg_oper_type": {
+      "zh": "操作类型"
+    },
+    "offer_serv_priv_cfg_remark": {
+      "zh": "备注"
+    },
+    "offer_serv_priv_cfg_shard1": {
+      "zh": "分片键1"
+    },
+    "offer_serv_priv_cfg_shard2": {
+      "zh": "分片键2"
+    },
+    "offer_serv_priv_cfg_status_cd": {
+      "zh": "状态"
+    },
+    "offer_serv_priv_cfg_status_date": {
+      "zh": "状态时间"
+    },
+    "offer_serv_priv_cfg_tenant_id": {
+      "zh": "租户ID"
+    },
+    "offer_serv_priv_cfg_update_date": {
+      "zh": "更新时间"
+    },
+    "offer_serv_priv_cfg_update_staff": {
+      "zh": "更新工号"
+    },
+    "offer_serv_priv_cfg_use_cust_id": {
+      "zh": "终端客户ID",
+      "notes": [
+        "源系统注释：终端客户id 默认0表示通用"
+      ]
+    },
+    "offer_serv_priv_cfg_use_version": {
+      "zh": "使用版本号"
+    },
+    "offer_serv_priv_cfg_hasOffer__column": {
+      "zh": "销售品ID"
+    },
+    "offer_serv_priv_cfg_hasServiceOffer__column": {
+      "zh": "服务ID"
+    },
+    "oper_log_client_ip": {
+      "zh": "客户端IP"
+    },
+    "oper_log_oper_code": {
+      "zh": "操作编码"
+    },
+    "oper_log_oper_date": {
+      "zh": "操作时间"
+    },
+    "oper_log_oper_detail": {
+      "zh": "附加信息"
+    },
+    "oper_log_oper_log_id": {
+      "zh": "操作日志ID"
+    },
+    "oper_log_remark": {
+      "zh": "备注"
+    },
+    "oper_log_remark1": {
+      "zh": "备注1"
+    },
+    "oper_log_remark2": {
+      "zh": "备注2"
+    },
+    "oper_log_remark3": {
+      "zh": "备注3"
+    },
+    "oper_log_remark4": {
+      "zh": "备注4"
+    },
+    "oper_log_remark5": {
+      "zh": "备注5"
+    },
+    "oper_log_result_code": {
+      "zh": "结果编码",
+      "notes": [
+        "源系统注释：结果编码，0-成功，1-失败"
+      ]
+    },
+    "oper_log_shard": {
+      "zh": "分片键",
+      "notes": [
+        "源系统注释：分片键，用账号id分片"
+      ]
+    },
+    "oper_log_trace_id": {
+      "zh": "唯一请求标识"
+    },
+    "oper_log_user_code": {
+      "zh": "账号编码"
+    },
+    "oper_log_user_id": {
+      "zh": "账号ID"
+    },
+    "oper_log_hasRole__column": {
+      "zh": "角色ID"
+    },
+    "operation_center_code": {
+      "zh": "所属中心"
+    },
+    "operation_module_code": {
+      "zh": "所属模块"
+    },
+    "operation_oper_code": {
+      "zh": "操作编码"
+    },
+    "operation_oper_detail_tmpl": {
+      "zh": "附加信息模版"
+    },
+    "operation_oper_name": {
+      "zh": "操作名称"
+    },
+    "operation_remark": {
+      "zh": "备注"
+    },
+    "operation_remark1": {
+      "zh": "备注1"
+    },
+    "operation_remark2": {
+      "zh": "备注2"
+    },
+    "operation_remark3": {
+      "zh": "备注3"
+    },
+    "operation_remark4": {
+      "zh": "备注4"
+    },
+    "operation_remark5": {
+      "zh": "备注5"
+    },
+    "operation_system_code": {
+      "zh": "所属系统编码"
+    },
+    "privilege_can_grant": {
+      "notes": [
+        "源系统注释：是否允许授权，0不允许，1允许"
+      ]
+    },
+    "privilege_priv_type": {
+      "notes": [
+        "源系统注释：权限类型(操作权限)，菜单：1000 控件：2000"
+      ]
+    },
+    "privilege_remark1": {
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "privilege_remark2": {
+      "notes": [
+        "源系统注释：备注2，预留字段"
+      ]
+    },
+    "privilege_remark3": {
+      "notes": [
+        "源系统注释：备注3，预留字段"
+      ]
+    },
+    "privilege_remark4": {
+      "notes": [
+        "源系统注释：备注4，预留字段"
+      ]
+    },
+    "privilege_remark5": {
+      "notes": [
+        "源系统注释：备注5，预留字段"
+      ]
+    },
+    "package_threshold_alert_alerted_time": {
+      "zh": "提醒时间"
+    },
+    "package_threshold_alert_bill_month": {
+      "zh": "账期"
+    },
+    "package_threshold_alert_iccid": {
+      "zh": "ICCID"
+    },
+    "package_threshold_alert_id": {
+      "zh": "主键ID"
+    },
+    "package_threshold_alert_msisdn": {
+      "zh": "接入号"
+    },
+    "package_threshold_alert_package_type": {
+      "zh": "套餐标识"
+    },
+    "package_threshold_alert_push_msg": {
+      "zh": "推送报文"
+    },
+    "package_threshold_alert_push_result": {
+      "zh": "推送结果"
+    },
+    "package_threshold_alert_remark1": {
+      "zh": "备注1"
+    },
+    "package_threshold_alert_remark2": {
+      "zh": "备注2"
+    },
+    "package_threshold_alert_threshold_type": {
+      "zh": "阈值类型"
+    },
+    "package_threshold_alert_usage_type": {
+      "zh": "用量标识"
+    },
+    "prod_inst_commercial_record_push_status_cd": {
+      "notes": [
+        "源系统注释：0 未推送，1 推送成功，2推送失败"
+      ]
+    },
+    "prod_inst_contract_expire_record_create_date": {
+      "zh": "创建时间"
+    },
+    "prod_inst_contract_expire_record_id": {
+      "zh": "记录ID"
+    },
+    "prod_inst_contract_expire_record_prod_inst_id": {
+      "zh": "产品实例ID"
+    },
+    "prod_inst_contract_expire_record_push_status_cd": {
+      "zh": "推送状态"
+    },
+    "prod_inst_contract_expire_record_push_target": {
+      "zh": "推送目标"
+    },
+    "prod_inst_contract_expire_record_push_target_type": {
+      "zh": "推送目标类型"
+    },
+    "prod_inst_contract_expire_record_remark": {
+      "zh": "备注"
+    },
+    "prod_inst_contract_expire_record_shard1": {
+      "zh": "产品实例分片键"
+    },
+    "prod_inst_contract_expire_record_update_date": {
+      "zh": "更新时间"
+    },
+    "priv_grant_create_staff": {
+      "zh": "创建人"
+    },
+    "priv_grant_create_time": {
+      "zh": "创建时间"
+    },
+    "priv_grant_grant_id": {
+      "zh": "授权ID"
+    },
+    "priv_grant_platform_type": {
+      "zh": "平台类型",
+      "notes": [
+        "源系统注释：平台类型：1001-飞书"
+      ]
+    },
+    "priv_grant_priv_id": {
+      "zh": "权限ID"
+    },
+    "priv_grant_remark": {
+      "zh": "备注"
+    },
+    "priv_grant_remark1": {
+      "zh": "备注1"
+    },
+    "priv_grant_remark2": {
+      "zh": "备注2"
+    },
+    "priv_grant_remark3": {
+      "zh": "备注3"
+    },
+    "priv_grant_remark4": {
+      "zh": "备注4"
+    },
+    "priv_grant_remark5": {
+      "zh": "备注5"
+    },
+    "priv_grant_status_cd": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态，1000-有效，1100-无效"
+      ]
+    },
+    "priv_grant_update_staff": {
+      "zh": "更新人"
+    },
+    "priv_grant_update_time": {
+      "zh": "更新时间"
+    },
+    "priv_grant_hasRole__column": {
+      "zh": "角色ID"
+    },
+    "prod_rel_CREATE_DATE": {
+      "zh": "创建时间"
+    },
+    "prod_rel_CREATE_STAFF": {
+      "zh": "创建人"
+    },
+    "prod_rel_CRT_VERSION": {
+      "zh": "创建版本号"
+    },
+    "prod_rel_REMARK": {
+      "zh": "备注"
+    },
+    "prod_rel_SHARD1": {
+      "zh": "分片键1"
+    },
+    "prod_rel_SHARD2": {
+      "zh": "分片键2"
+    },
+    "prod_rel_STATUS_DATE": {
+      "zh": "状态时间"
+    },
+    "prod_rel_TENANT_ID": {
+      "zh": "租户ID"
+    },
+    "prod_rel_UPDATE_DATE": {
+      "zh": "更新时间"
+    },
+    "prod_rel_UPDATE_STAFF": {
+      "zh": "更新人"
+    },
+    "prod_rel_USE_VERSION": {
+      "zh": "使用版本"
+    },
+    "prod_rel_a_prod_id": {
+      "zh": "A端产品标识"
+    },
+    "prod_rel_address_id": {
+      "zh": "供应商ID",
+      "notes": [
+        "源系统注释：供应商id 默认0表示通用"
+      ]
+    },
+    "prod_rel_apply_region_id": {
+      "zh": "适用区域标识"
+    },
+    "prod_rel_eff_date": {
+      "zh": "生效时间"
+    },
+    "prod_rel_exp_date": {
+      "zh": "失效时间"
+    },
+    "prod_rel_ext_cust_id": {
+      "zh": "外部客户编码",
+      "notes": [
+        "源系统注释：外部客户编码 默认0表示通用"
+      ]
+    },
+    "prod_rel_prod_rel_id": {
+      "zh": "产品关系标识"
+    },
+    "prod_rel_rel_type": {
+      "zh": "产品关系类型",
+      "notes": [
+        "源系统注释：产品关系类型：主从关系、互斥关系、构成关系、依赖关系等等。 attr_nbr = PRD-0007 100100 可选依赖关系 100300 构成关系 100500 群子关系 100600 主从关系 200000 互斥关系 100000 强制依赖关系 101100 绑定关系 101200 共线关系 101300 代付费关系 101400 同号关系 101500 同前缀关系"
+      ]
+    },
+    "prod_rel_status_cd": {
+      "zh": "状态"
+    },
+    "prod_rel_use_cust_id": {
+      "zh": "终端客户ID",
+      "notes": [
+        "源系统注释：终端客户id 默认0表示通用"
+      ]
+    },
+    "prod_rel_z_prod_id": {
+      "zh": "Z端产品标识"
+    },
+    "prod_rel_hasRole__column": {
+      "zh": "产品关系角色标识"
+    },
+    "role_role_level": {
+      "notes": [
+        "源系统注释：1-一级管理员，2-二级普通用户"
+      ]
+    },
+    "role_role_type": {
+      "notes": [
+        "源系统注释：预留字段，角色类型，0-超级管理员，1-运营商角色，2-企业客户角色，国际CMP只有2-企业客户角色，默认值2"
+      ]
+    },
+    "rule_certificate_create_staff": {
+      "zh": "创建账号ID"
+    },
+    "rule_certificate_create_time": {
+      "zh": "创建时间"
+    },
+    "rule_certificate_file_name": {
+      "zh": "文件名称"
+    },
+    "rule_certificate_file_path": {
+      "zh": "文件路径"
+    },
+    "rule_certificate_remark": {
+      "zh": "备注"
+    },
+    "rule_certificate_rule_id": {
+      "zh": "规则ID"
+    },
+    "rule_certificate_update_staff": {
+      "zh": "更新账号ID"
+    },
+    "rule_certificate_update_time": {
+      "zh": "最近更新时间"
+    },
+    "service_offer_oper_type": {
+      "notes": [
+        "源系统注释：对象操作方式，增删改"
+      ]
+    },
+    "service_offer_service_offer_type": {
+      "notes": [
+        "源系统注释：服务作用对象类型，客户/产品/帐户/销售品/订单"
+      ]
+    },
+    "service_offer_shard1": {
+      "notes": [
+        "源系统注释：分片键1，固定值-1。"
+      ]
+    },
+    "service_offer_shard2": {
+      "notes": [
+        "源系统注释：分片键2，固定值-1。"
+      ]
+    },
+    "rule_record_action_dest": {
+      "zh": "动作地址"
+    },
+    "rule_record_create_staff": {
+      "zh": "创建账号ID"
+    },
+    "rule_record_create_time": {
+      "zh": "创建时间"
+    },
+    "rule_record_cust_id": {
+      "zh": "归属企业ID"
+    },
+    "rule_record_err_info": {
+      "zh": "失败原因"
+    },
+    "rule_record_msg_info": {
+      "zh": "提醒消息"
+    },
+    "rule_record_msisdn": {
+      "zh": "触发规则卡号"
+    },
+    "rule_record_origin_content": {
+      "zh": "触发原文"
+    },
+    "rule_record_record_id": {
+      "zh": "记录主键"
+    },
+    "rule_record_remark": {
+      "zh": "备注"
+    },
+    "rule_record_rule_id": {
+      "zh": "规则主键ID"
+    },
+    "rule_record_send_num": {
+      "zh": "发送次数",
+      "notes": [
+        "源系统注释：发送次数，重试次数不超过3次"
+      ]
+    },
+    "rule_record_send_state": {
+      "zh": "发送状态"
+    },
+    "rule_record_send_time": {
+      "zh": "发送时间"
+    },
+    "rule_record_shard": {
+      "zh": "分片键"
+    },
+    "rule_record_status_cd": {
+      "zh": "状态"
+    },
+    "rule_record_supplier_nbr": {
+      "zh": "供应商标识"
+    },
+    "rule_record_update_staff": {
+      "zh": "更新账号ID"
+    },
+    "rule_record_update_time": {
+      "zh": "最近更新时间"
+    },
+    "rule_sim_record_create_staff": {
+      "zh": "创建账号ID"
+    },
+    "rule_sim_record_create_time": {
+      "zh": "创建时间"
+    },
+    "rule_sim_record_msisdn": {
+      "zh": "触发规则卡号"
+    },
+    "rule_sim_record_record_id": {
+      "zh": "记录主键"
+    },
+    "rule_sim_record_remark": {
+      "zh": "备注"
+    },
+    "rule_sim_record_rule_id": {
+      "zh": "规则主键ID"
+    },
+    "rule_sim_record_shard": {
+      "zh": "分片键"
+    },
+    "rule_sim_record_update_staff": {
+      "zh": "更新账号ID"
+    },
+    "rule_sim_record_update_time": {
+      "zh": "最近更新时间"
+    },
+    "rule_supplier_rel_create_staff": {
+      "zh": "创建账号ID"
+    },
+    "rule_supplier_rel_create_time": {
+      "zh": "创建时间"
+    },
+    "rule_supplier_rel_rel_id": {
+      "zh": "关系ID"
+    },
+    "rule_supplier_rel_rel_type": {
+      "zh": "关系类型"
+    },
+    "rule_supplier_rel_rel_value": {
+      "zh": "关系值"
+    },
+    "rule_supplier_rel_remark": {
+      "zh": "备注"
+    },
+    "rule_supplier_rel_supplier_nbr": {
+      "zh": "供应商标识"
+    },
+    "rule_supplier_rel_update_staff": {
+      "zh": "更新账号ID"
+    },
+    "rule_supplier_rel_update_time": {
+      "zh": "最近更新时间"
+    },
+    "rule_strategy_action_dest": {
+      "zh": "动作地址"
+    },
+    "rule_strategy_action_type": {
+      "zh": "动作类型"
+    },
+    "rule_strategy_create_staff": {
+      "zh": "创建账号ID"
+    },
+    "rule_strategy_create_time": {
+      "zh": "创建时间"
+    },
+    "rule_strategy_cust_id": {
+      "zh": "归属企业ID"
+    },
+    "rule_strategy_ext_cust_id": {
+      "zh": "外部供应商客户标识"
+    },
+    "rule_strategy_obj_desc": {
+      "zh": "对象描述"
+    },
+    "rule_strategy_obj_id": {
+      "zh": "对象ID"
+    },
+    "rule_strategy_obj_type": {
+      "zh": "对象类型"
+    },
+    "rule_strategy_remark": {
+      "zh": "备注"
+    },
+    "rule_strategy_rule_id": {
+      "zh": "规则策略ID"
+    },
+    "rule_strategy_rule_name": {
+      "zh": "规则策略名称"
+    },
+    "rule_strategy_rule_state": {
+      "zh": "规则状态",
+      "notes": [
+        "源系统注释：规则状态：1000 启用；2000 停用 默认启用"
+      ]
+    },
+    "rule_strategy_rule_sub_type": {
+      "zh": "规则子类型"
+    },
+    "rule_strategy_rule_type": {
+      "zh": "规则类别"
+    },
+    "rule_strategy_rule_value": {
+      "zh": "阈值"
+    },
+    "rule_strategy_state_time": {
+      "zh": "状态修改时间"
+    },
+    "rule_strategy_supplier_nbr": {
+      "zh": "供应商标识"
+    },
+    "rule_strategy_supplier_rule_name": {
+      "zh": "供应商侧规则名称"
+    },
+    "rule_strategy_supplier_rule_no": {
+      "zh": "供应商侧规则标识"
+    },
+    "rule_strategy_update_staff": {
+      "zh": "更新账号ID"
+    },
+    "rule_strategy_update_time": {
+      "zh": "最近更新时间"
+    },
+    "rule_strategy_value_type": {
+      "zh": "阈值类型"
+    },
+    "sms_config_config_id": {
+      "zh": "配置主键"
+    },
+    "sms_config_create_date": {
+      "zh": "创建时间"
+    },
+    "sms_config_create_user": {
+      "zh": "创建人"
+    },
+    "sms_config_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "sms_config_ext_cust_id": {
+      "zh": "外部客户ID"
+    },
+    "sms_config_remark": {
+      "zh": "备注"
+    },
+    "sms_config_remark1": {
+      "zh": "备注1"
+    },
+    "sms_config_remark2": {
+      "zh": "备注2"
+    },
+    "sms_config_remark3": {
+      "zh": "备注3"
+    },
+    "sms_config_source_addr": {
+      "zh": "主叫号码"
+    },
+    "sms_config_status": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态（ON-启用，OFF-禁用）"
+      ]
+    },
+    "sms_config_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "sms_config_update_date": {
+      "zh": "更新时间"
+    },
+    "sms_config_update_user": {
+      "zh": "更新人"
+    },
+    "sub_push_callback_url": {
+      "notes": [
+        "源系统注释：订阅推送地址，UrlEncode转码"
+      ]
+    },
+    "sub_push_end_date": {
+      "notes": [
+        "源系统注释：订阅结束时间，格式为YYYYMMDDHH24MISS，默认为系统当前时间后一年"
+      ]
+    },
+    "sub_push_remark1": {
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "sub_push_remark2": {
+      "notes": [
+        "源系统注释：备注2，预留字段"
+      ]
+    },
+    "sub_push_start_date": {
+      "notes": [
+        "源系统注释：订阅起始时间，格式为YYYYMMDDHH24MISS，默认为系统当前时间"
+      ]
+    },
+    "supplier_account_config_account_type": {
+      "zh": "账号类型",
+      "notes": [
+        "源系统注释：账号类型：1、查询；2、受理；3、发短信；4、自动化规则；"
+      ]
+    },
+    "supplier_account_config_account_value": {
+      "zh": "账号鉴权信息"
+    },
+    "supplier_account_config_config_id": {
+      "zh": "配置主键"
+    },
+    "supplier_account_config_create_date": {
+      "zh": "创建时间"
+    },
+    "supplier_account_config_create_user": {
+      "zh": "创建人"
+    },
+    "supplier_account_config_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "supplier_account_config_cust_name": {
+      "zh": "终端客户名称"
+    },
+    "supplier_account_config_ext_cust_id": {
+      "zh": "外部客户ID"
+    },
+    "supplier_account_config_remark": {
+      "zh": "备注"
+    },
+    "supplier_account_config_remark1": {
+      "zh": "备注1",
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "supplier_account_config_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "supplier_account_config_supplier_name": {
+      "zh": "供应商名称"
+    },
+    "supplier_account_config_update_date": {
+      "zh": "更新时间"
+    },
+    "supplier_account_config_update_user": {
+      "zh": "更新人"
+    },
+    "sim_card_active_report_accept_date": {
+      "zh": "受理时间"
+    },
+    "sim_card_active_report_address_id": {
+      "zh": "供应商标识"
+    },
+    "sim_card_active_report_busi_order_number": {
+      "zh": "商机单号"
+    },
+    "sim_card_active_report_create_staff": {
+      "zh": "创建人"
+    },
+    "sim_card_active_report_create_time": {
+      "zh": "创建时间"
+    },
+    "sim_card_active_report_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "sim_card_active_report_cust_name": {
+      "zh": "终端客户名称"
+    },
+    "sim_card_active_report_group_order_number": {
+      "zh": "集团订单号"
+    },
+    "sim_card_active_report_msisdn": {
+      "zh": "接入号"
+    },
+    "sim_card_active_report_offer_name": {
+      "zh": "套餐名称"
+    },
+    "sim_card_active_report_remark": {
+      "zh": "备注"
+    },
+    "sim_card_active_report_remark1": {
+      "zh": "备注1",
+      "notes": [
+        "源系统注释：备注1,预留字段"
+      ]
+    },
+    "sim_card_active_report_report_id": {
+      "zh": "主键"
+    },
+    "sim_card_active_report_supplier_name": {
+      "zh": "供应商名称"
+    },
+    "sim_card_active_report_update_staff": {
+      "zh": "更新人"
+    },
+    "sim_card_active_report_update_time": {
+      "zh": "更新时间"
+    },
+    "sys_document_create_staff": {
+      "zh": "创建人"
+    },
+    "sys_document_create_time": {
+      "zh": "创建时间"
+    },
+    "sys_document_doc_desc": {
+      "zh": "文档描述"
+    },
+    "sys_document_doc_id": {
+      "zh": "文档ID"
+    },
+    "sys_document_doc_name": {
+      "zh": "文档名称"
+    },
+    "sys_document_doc_type": {
+      "zh": "文档类型"
+    },
+    "sys_document_doc_url": {
+      "zh": "文档路径"
+    },
+    "sys_document_remark": {
+      "zh": "备注"
+    },
+    "sys_document_remark1": {
+      "zh": "备注1"
+    },
+    "sys_document_remark2": {
+      "zh": "备注2"
+    },
+    "sys_document_remark3": {
+      "zh": "备注3"
+    },
+    "sys_document_remark4": {
+      "zh": "备注4"
+    },
+    "sys_document_remark5": {
+      "zh": "备注5"
+    },
+    "sys_document_status_cd": {
+      "zh": "状态"
+    },
+    "sys_document_update_staff": {
+      "zh": "更新人"
+    },
+    "sys_document_update_time": {
+      "zh": "更新时间"
+    },
+    "supplier_customer_config_config_id": {
+      "zh": "配置主键"
+    },
+    "supplier_customer_config_create_staff": {
+      "zh": "创建人"
+    },
+    "supplier_customer_config_create_time": {
+      "zh": "创建时间"
+    },
+    "supplier_customer_config_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "supplier_customer_config_cust_name": {
+      "zh": "终端客户名称"
+    },
+    "supplier_customer_config_cust_nbr": {
+      "zh": "终端客户编码"
+    },
+    "supplier_customer_config_ext_cust_id_one": {
+      "zh": "外部客户标识1"
+    },
+    "supplier_customer_config_ext_cust_id_two": {
+      "zh": "外部客户标识2"
+    },
+    "supplier_customer_config_remark": {
+      "zh": "备注"
+    },
+    "supplier_customer_config_remark1": {
+      "zh": "备注1",
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "supplier_customer_config_sftp_property": {
+      "zh": "SFTP配置"
+    },
+    "supplier_customer_config_supplier_cust_chinese_name": {
+      "zh": "供应商客户中文名"
+    },
+    "supplier_customer_config_supplier_cust_english_name": {
+      "zh": "供应商客户英文名"
+    },
+    "supplier_customer_config_supplier_id": {
+      "zh": "供应商标识"
+    },
+    "supplier_customer_config_supplier_name": {
+      "zh": "供应商名称"
+    },
+    "supplier_customer_config_supplier_simple_name": {
+      "zh": "供应商简称"
+    },
+    "supplier_customer_config_update_staff": {
+      "zh": "更新人"
+    },
+    "supplier_customer_config_update_time": {
+      "zh": "更新时间"
+    },
+    "supplier_apn_attr_config_attr_id": {
+      "zh": "业务对象属性规格编码"
+    },
+    "supplier_apn_attr_config_config_id": {
+      "zh": "配置主键"
+    },
+    "supplier_apn_attr_config_create_staff": {
+      "zh": "创建人"
+    },
+    "supplier_apn_attr_config_create_time": {
+      "zh": "创建时间"
+    },
+    "supplier_apn_attr_config_remark": {
+      "zh": "备注"
+    },
+    "supplier_apn_attr_config_remark1": {
+      "zh": "备注1",
+      "notes": [
+        "源系统注释：备注1，预留字段"
+      ]
+    },
+    "supplier_apn_attr_config_supplier_apn_name": {
+      "zh": "供应商APN名称"
+    },
+    "supplier_apn_attr_config_supplier_name": {
+      "zh": "供应商名称"
+    },
+    "supplier_apn_attr_config_supplier_nbr": {
+      "zh": "供应商标识"
+    },
+    "supplier_apn_attr_config_update_staff": {
+      "zh": "更新人"
+    },
+    "supplier_apn_attr_config_update_time": {
+      "zh": "更新时间"
+    },
+    "sms_record_create_date": {
+      "zh": "创建时间"
+    },
+    "sms_record_create_user": {
+      "zh": "创建人"
+    },
+    "sms_record_cust_id": {
+      "zh": "终端客户ID"
+    },
+    "sms_record_data_coding": {
+      "zh": "数据编码方案"
+    },
+    "sms_record_deliver_addr": {
+      "zh": "回执投递状态地址"
+    },
+    "sms_record_deliver_content": {
+      "zh": "回执内容"
+    },
+    "sms_record_deliver_date": {
+      "zh": "回执时间"
+    },
+    "sms_record_deliver_status": {
+      "zh": "回执状态"
+    },
+    "sms_record_dst_addr": {
+      "zh": "被叫号码"
+    },
+    "sms_record_esm_class": {
+      "zh": "短消息类型",
+      "notes": [
+        "源系统注释：短消息类型，submit_sm消息来说，该字段必须为0"
+      ]
+    },
+    "sms_record_ext_cust_id": {
+      "zh": "外部客户ID"
+    },
+    "sms_record_message_id": {
+      "zh": "短消息ID"
+    },
+    "sms_record_msg_charset": {
+      "zh": "短信编码"
+    },
+    "sms_record_priority_flag": {
+      "zh": "短消息优先级",
+      "notes": [
+        "源系统注释：短消息的优先级,0 = lowest priority, 1..2..3 = highest priority"
+      ]
+    },
+    "sms_record_protocol_id": {
+      "zh": "GSM协议类型",
+      "notes": [
+        "源系统注释：GSM协议类型，默认为0"
+      ]
+    },
+    "sms_record_push_addr": {
+      "zh": "上行短信推送地址"
+    },
+    "sms_record_push_content": {
+      "zh": "上行短信推送内容"
+    },
+    "sms_record_push_date": {
+      "zh": "上行短信推送时间"
+    },
+    "sms_record_push_err_msg": {
+      "zh": "上行短信推送错误信息"
+    },
+    "sms_record_push_status": {
+      "zh": "上行短信推送状态"
+    },
+    "sms_record_record_id": {
+      "zh": "主键"
+    },
+    "sms_record_registered_delivery": {
+      "zh": "是否需要回执报告",
+      "notes": [
+        "源系统注释：是否需要回执报告 0-不需要，1-需要"
+      ]
+    },
+    "sms_record_remark": {
+      "zh": "备注"
+    },
+    "sms_record_remark1": {
+      "zh": "备注1"
+    },
+    "sms_record_remark2": {
+      "zh": "备注2"
+    },
+    "sms_record_remark3": {
+      "zh": "备注3"
+    },
+    "sms_record_replace_if_present_flag": {
+      "zh": "替换短消息标志",
+      "notes": [
+        "源系统注释：字段表示替换短消息标志，0-不替换，1-替换"
+      ]
+    },
+    "sms_record_schedule_delivery_time": {
+      "zh": "计划下发时间",
+      "notes": [
+        "源系统注释：计划下发该短消息的时间,默认为空，立即发送"
+      ]
+    },
+    "sms_record_send_status": {
+      "zh": "发送状态"
+    },
+    "sms_record_sequence_number": {
+      "zh": "消息序列号"
+    },
+    "sms_record_service_type": {
+      "zh": "消息服务类型",
+      "notes": [
+        "源系统注释：消息的服务类型 Default 空 默认不指定"
+      ]
+    },
+    "sms_record_shard": {
+      "zh": "分片键"
+    },
+    "sms_record_sms_direction": {
+      "zh": "短信发送方向",
+      "notes": [
+        "源系统注释：短信发送方向 0 下行 1上行 默认0"
+      ]
+    },
+    "sms_record_source_addr": {
+      "zh": "主叫号码"
+    },
+    "sms_record_source_addr_npi": {
+      "zh": "源地址编码方案",
+      "notes": [
+        "源系统注释：源地址编码方案 0-未知，1-ISDN或电话号码编码方案（E164/E163），对于任意实体SC，MSC或MS，都有效"
+      ]
+    },
+    "sms_record_source_addr_ton": {
+      "zh": "源地址编码类型",
+      "notes": [
+        "源系统注释：源地址编码类型 1-国际号码，2-国内号码"
+      ]
+    },
+    "sms_record_status": {
+      "zh": "状态"
+    },
+    "sms_record_submit_content": {
+      "zh": "短信内容"
+    },
+    "sms_record_submit_date": {
+      "zh": "短信发送时间"
+    },
+    "sms_record_supplier_id": {
+      "zh": "供应商ID"
+    },
+    "sms_record_transaction_id": {
+      "zh": "流水号"
+    },
+    "sms_record_unsuccess_reason": {
+      "zh": "发送失败原因描述"
+    },
+    "sms_record_update_date": {
+      "zh": "更新时间"
+    },
+    "sms_record_update_user": {
+      "zh": "更新人"
+    },
+    "sms_record_validity_period": {
+      "zh": "短消息有效期",
+      "notes": [
+        "源系统注释：自营短信,该字段表示短消息的最后生存期限，空代表默认有效期，对转售表示有效时常-秒"
+      ]
+    },
+    "webhook_record_detail_create_staff": {
+      "zh": "创建人"
+    },
+    "webhook_record_detail_create_time": {
+      "zh": "创建时间"
+    },
+    "webhook_record_detail_detail_id": {
+      "zh": "主键"
+    },
+    "webhook_record_detail_handler_index": {
+      "zh": "供应商处理索引"
+    },
+    "webhook_record_detail_message": {
+      "zh": "处理信息"
+    },
+    "webhook_record_detail_record_id": {
+      "zh": "record表主键"
+    },
+    "webhook_record_detail_remark": {
+      "zh": "备注"
+    },
+    "webhook_record_detail_remark1": {
+      "zh": "备注1"
+    },
+    "webhook_record_detail_status_cd": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态0-未处理,1-处理中,2-成功,3-失败"
+      ]
+    },
+    "webhook_record_detail_system_code": {
+      "zh": "所属系统"
+    },
+    "webhook_record_detail_update_staff": {
+      "zh": "更新人"
+    },
+    "webhook_record_detail_update_time": {
+      "zh": "更新时间"
+    },
+    "system_user_city_region_id": {
+      "zh": "市区域标识"
+    },
+    "system_user_corp_id": {
+      "zh": "企业客户ID"
+    },
+    "system_user_country_region_id": {
+      "zh": "国家区域标识"
+    },
+    "system_user_create_from": {
+      "zh": "账号来源",
+      "notes": [
+        "源系统注释：账号来源，0-CMP，1-CRM"
+      ]
+    },
+    "system_user_create_staff": {
+      "zh": "创建人"
+    },
+    "system_user_create_time": {
+      "zh": "创建时间"
+    },
+    "system_user_del_flag": {
+      "zh": "删除标记",
+      "notes": [
+        "源系统注释：删除标记，0-未删除，1-已删除"
+      ]
+    },
+    "system_user_email": {
+      "zh": "电子邮箱"
+    },
+    "system_user_fax": {
+      "zh": "传真"
+    },
+    "system_user_mobile": {
+      "zh": "手机号码"
+    },
+    "system_user_parent_user_id": {
+      "zh": "父账号ID"
+    },
+    "system_user_password": {
+      "zh": "账号密码"
+    },
+    "system_user_phone": {
+      "zh": "办公电话"
+    },
+    "system_user_prov_region_id": {
+      "zh": "省区域标识"
+    },
+    "system_user_pwd_modify_date": {
+      "zh": "密码修改时间"
+    },
+    "system_user_remark": {
+      "zh": "备注"
+    },
+    "system_user_remark1": {
+      "zh": "备注1"
+    },
+    "system_user_remark2": {
+      "zh": "备注2"
+    },
+    "system_user_remark3": {
+      "zh": "备注3"
+    },
+    "system_user_remark4": {
+      "zh": "备注4"
+    },
+    "system_user_remark5": {
+      "zh": "备注5"
+    },
+    "system_user_sale_city_id": {
+      "zh": "销售单位ID"
+    },
+    "system_user_status_cd": {
+      "zh": "状态",
+      "notes": [
+        "源系统注释：状态，1000-有效，1100-无效"
+      ]
+    },
+    "system_user_status_date": {
+      "zh": "启用停用时间",
+      "notes": [
+        "源系统注释：启用/停用时间，默认当前时间"
+      ]
+    },
+    "system_user_super_admin": {
+      "zh": "是否运营商账号",
+      "notes": [
+        "源系统注释：是否运营商账号，0-否，1-是"
+      ]
+    },
+    "system_user_update_staff": {
+      "zh": "更新人"
+    },
+    "system_user_update_time": {
+      "zh": "更新时间"
+    },
+    "system_user_user_code": {
+      "zh": "账号编码"
+    },
+    "system_user_user_id": {
+      "zh": "主键"
+    },
+    "system_user_user_name": {
+      "zh": "姓名"
+    },
+    "system_user_hasRole__column": {
+      "zh": "角色ID"
+    },
+    "webhook_record_apn": {
+      "zh": "APN"
+    },
+    "webhook_record_busi_date": {
+      "zh": "业务日期"
+    },
+    "webhook_record_busi_path": {
+      "zh": "业务请求路径"
+    },
+    "webhook_record_busi_type": {
+      "zh": "业务类型",
+      "notes": [
+        "源系统注释：业务类型，0-卡状态变更，其他枚举后续扩充"
+      ]
+    },
+    "webhook_record_create_staff": {
+      "zh": "创建人"
+    },
+    "webhook_record_create_time": {
+      "zh": "创建时间"
+    },
+    "webhook_record_cust_id": {
+      "zh": "终端客户标识"
+    },
+    "webhook_record_iccid": {
+      "zh": "ICCID"
+    },
+    "webhook_record_id": {
+      "zh": "主键ID"
+    },
+    "webhook_record_imsi": {
+      "zh": "IMSI"
+    },
+    "webhook_record_message": {
+      "zh": "操作结果描述"
+    },
+    "webhook_record_msisdn": {
+      "zh": "MSISDN"
+    },
+    "webhook_record_origin_msg": {
+      "zh": "原始报文"
+    },
+    "webhook_record_remark": {
+      "zh": "备注"
+    },
+    "webhook_record_remark1": {
+      "zh": "备注1"
+    },
+    "webhook_record_remark2": {
+      "zh": "备注2"
+    },
+    "webhook_record_remark3": {
+      "zh": "备注3"
+    },
+    "webhook_record_remark4": {
+      "zh": "备注4"
+    },
+    "webhook_record_remark5": {
+      "zh": "备注5"
+    },
+    "webhook_record_retry": {
+      "zh": "重试次数"
+    },
+    "webhook_record_state_date": {
+      "zh": "工单处理时间"
+    },
+    "webhook_record_status_cd": {
+      "zh": "处理状态",
+      "notes": [
+        "源系统注释：状态0-未处理,1-处理中,2-成功,3-失败"
+      ]
+    },
+    "webhook_record_sync_flag": {
+      "zh": "同步状态",
+      "notes": [
+        "源系统注释：同步状态，0-未同步，1-同步成功，2-同步失败"
+      ]
+    },
+    "webhook_record_system_code": {
+      "zh": "所属系统"
+    },
+    "webhook_record_update_staff": {
+      "zh": "更新人"
+    },
+    "webhook_record_update_time": {
+      "zh": "更新时间"
+    }
+  },
+  "object_properties": {
+    "b2b2c_offer_config_hasOffer": {
+      "zh": "关联套餐"
+    },
+    "bbc_offer_accu_cfg_hasOffer": {
+      "zh": "关联套餐"
+    },
+    "bulletin_rcv_obj_rel_hasBulletin": {
+      "zh": "关联公告"
+    },
+    "busi_entry_rstr_hasOffer": {
+      "zh": "关联主套餐"
+    },
+    "busi_entry_rstr_hasServiceOffer": {
+      "zh": "关联服务"
+    },
+    "busi_attr_link_rela_hasServiceOffer": {
+      "zh": "关联服务"
+    },
+    "busi_entry_rstr_template_hasBusiEntryRstr": {
+      "zh": "业务入口限制"
+    },
+    "offer_prod_rel_hasOffer": {
+      "zh": "关联销售品"
+    },
+    "offer_prod_rel_hasRole": {
+      "zh": "关联角色"
+    },
+    "offer_rel_rely_hasRole": {
+      "zh": "关联角色"
+    },
+    "offer_serv_priv_cfg_hasOffer": {
+      "zh": "关联销售品"
+    },
+    "offer_serv_priv_cfg_hasServiceOffer": {
+      "zh": "关联服务"
+    },
+    "oper_log_hasRole": {
+      "zh": "操作角色"
+    },
+    "priv_grant_hasRole": {
+      "zh": "授权角色"
+    },
+    "prod_rel_hasRole": {
+      "zh": "产品关系角色"
+    },
+    "system_user_hasRole": {
+      "zh": "账号所属角色"
+    }
+  },
+  "subsets": {
+    "ActiveDocument": {
+      "zh": "有效文档"
+    },
+    "InactiveDocument": {
+      "zh": "无效文档"
+    },
+    "SystemHelpDocument": {
+      "zh": "系统帮助文档"
+    }
+  },
+  "enums": {},
+  "meta": {
+    "owl": "iotc_cmp.owl",
+    "owl_sha256": "fb5a3c575e93672729694d3245d93e60c2b0c415be50319444f6ff3b22d3313e",
+    "reference_sql": "iotc_cmp_2026-09-23.sql",
+    "model": "deepseek-chat",
+    "domain": "物联网连接管理平台",
+    "generated_at": "2026-11-14T08:20:35+00:00",
+    "note": "zh = LLM-suggested Chinese name (used only where the ontology has none); notes = source-system comments the ontology annotation lacks. Review before import."
+  }
+}
