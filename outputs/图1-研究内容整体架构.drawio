@@ -22,7 +22,7 @@
         <mxCell id="item0_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontFamily=Heiti SC;fontSize=14;fontColor=default;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;div style=&quot;letter-spacing: -0.13px; line-height: 19.2px; text-align: start;&quot;&gt;中文语义与码值补充&lt;/div&gt;" vertex="1">
           <mxGeometry height="52" width="210" x="65" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="item0_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontFamily=Heiti SC;fontSize=14;" value="外键补全" vertex="1">
+        <mxCell id="item0_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontFamily=Heiti SC;fontSize=14;" value="语义引导的&lt;br&gt;隐含外键发现" vertex="1">
           <mxGeometry height="52" width="210" x="65" y="410" as="geometry" />
         </mxCell>
         <mxCell id="down0" edge="1" parent="1" source="prob0" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="col0">
