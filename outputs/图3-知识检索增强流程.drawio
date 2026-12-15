@@ -69,7 +69,7 @@
         <mxCell id="B4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;" value="实体投票选表" vertex="1">
           <mxGeometry height="64" width="180" x="595" y="345" as="geometry" />
         </mxCell>
-        <mxCell id="B5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;" value="外键图广度优先搜索" vertex="1">
+        <mxCell id="B5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;" value="外键路径自适应检索" vertex="1">
           <mxGeometry height="64" width="180" x="595" y="460" as="geometry" />
         </mxCell>
         <mxCell id="B6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;" value="上下文构建" vertex="1">
