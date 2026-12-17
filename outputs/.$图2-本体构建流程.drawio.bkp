@@ -1,88 +1,88 @@
 <mxfile host="Electron">
-  <diagram id="图2-本体构建流程.drawio" name="图2 表结构本体构建流程">
+  <diagram id="图2-本体构建流程.drawio" name="图2 基于SQL表结构的本体构建方案">
     <mxGraphModel dx="964" dy="633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="860" pageHeight="560" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="in" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=8;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#f5f5f5;strokeColor=#666666;" value="业务库 DDL 与字段注释" vertex="1">
+        <mxCell id="in" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=8;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#f5f5f5;strokeColor=#666666;" value="SQL表结构与字段注释" vertex="1">
           <mxGeometry height="60" width="230" x="40" y="20" as="geometry" />
         </mxCell>
         <mxCell id="c0" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;" value="" vertex="1">
           <mxGeometry height="310" width="230" x="40" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="t0" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="① 初始本体生成" vertex="1">
+        <mxCell id="t0" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="① 隐含外键发现" vertex="1">
           <mxGeometry height="30" width="230" x="40" y="128" as="geometry" />
         </mxCell>
-        <mxCell id="b00" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="解析表结构与字段注释" vertex="1">
+        <mxCell id="b00" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="解析表结构和字段注释" vertex="1">
           <mxGeometry height="60" width="200" x="55" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="b01" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="按表间依赖关系排序" vertex="1">
+        <mxCell id="b01" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="候选关联字段生成" vertex="1">
           <mxGeometry height="60" width="200" x="55" y="255" as="geometry" />
         </mxCell>
-        <mxCell id="e01" edge="1" parent="1" source="b00" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b01" value="">
+        <mxCell id="e01" edge="1" parent="1" source="b00" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b01" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="b02" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=default;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;div style=&quot;letter-spacing: -0.13px; line-height: 19.2px;&quot;&gt;迭代生成初始 OWL&lt;br&gt;（类 / 数据属性 / 对象属性）&lt;/div&gt;" vertex="1">
+        <mxCell id="b02" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="语义引导的&lt;br&gt;条件包含依赖检测" vertex="1">
           <mxGeometry height="60" width="200" x="55" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="e02" edge="1" parent="1" source="b01" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b02" value="">
+        <mxCell id="e02" edge="1" parent="1" source="b01" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b02" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c1" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;" value="" vertex="1">
           <mxGeometry height="310" width="230" x="330" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="t1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="② 语义补充" vertex="1">
+        <mxCell id="t1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="② 迭代式初始本体生成" vertex="1">
           <mxGeometry height="30" width="230" x="330" y="128" as="geometry" />
         </mxCell>
-        <mxCell id="b10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="补充表和字段的&lt;br&gt;中文名称与业务说明" vertex="1">
+        <mxCell id="b10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="构建表间依赖图" vertex="1">
           <mxGeometry height="60" width="200" x="345" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="b11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="将码值含义&lt;br&gt;写入字段说明" vertex="1">
+        <mxCell id="b11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="按表间依赖关系排序" vertex="1">
           <mxGeometry height="60" width="200" x="345" y="255" as="geometry" />
         </mxCell>
-        <mxCell id="e11" edge="1" parent="1" source="b10" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b11" value="">
+        <mxCell id="e11" edge="1" parent="1" source="b10" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b11" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="b12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="生成可人工审阅的&lt;br&gt;语义增强清单" vertex="1">
+        <mxCell id="b12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="逐表迭代生成初始 OWL&lt;br&gt;（类 / 数据属性 / 对象属性）" vertex="1">
           <mxGeometry height="60" width="200" x="345" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="e12" edge="1" parent="1" source="b11" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b12" value="">
+        <mxCell id="e12" edge="1" parent="1" source="b11" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b12" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c2" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;dashed=1;" value="" vertex="1">
           <mxGeometry height="310" width="230" x="620" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="t2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="③ 外键补全与校验" vertex="1">
+        <mxCell id="t2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Heiti SC;fontSize=15;fontStyle=1;" value="③ 语义增强与本体校验" vertex="1">
           <mxGeometry height="30" width="230" x="620" y="128" as="geometry" />
         </mxCell>
-        <mxCell id="b20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" value="人工审核&lt;br&gt;模型推断的外键" vertex="1">
+        <mxCell id="b20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" value="补充表和字段的&lt;br&gt;中文名称与业务说明" vertex="1">
           <mxGeometry height="60" width="200" x="635" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="b21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" value="手动补充&lt;br&gt;缺失的对象属性" vertex="1">
+        <mxCell id="b21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" value="编码取值与关联条件&lt;br&gt;规范化表达" vertex="1">
           <mxGeometry height="60" width="200" x="635" y="255" as="geometry" />
         </mxCell>
-        <mxCell id="e21" edge="1" parent="1" source="b20" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b21" value="">
+        <mxCell id="e21" edge="1" parent="1" source="b20" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b21" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="b22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fillColor=#ffe6cc;strokeColor=#d79b00;" value="覆盖率与一致性校验" vertex="1">
           <mxGeometry height="60" width="200" x="635" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="e22" edge="1" parent="1" source="b21" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="b22" value="">
+        <mxCell id="e22" edge="1" parent="1" source="b21" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="b22" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ein" edge="1" parent="1" source="in" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="c0" value="">
+        <mxCell id="out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="运营商客服业务本体" vertex="1">
+          <mxGeometry height="60" width="230" x="620" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ein" edge="1" parent="1" source="in" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="c0" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oJzZx-h7CcUvA3fMfb01-1" edge="1" parent="1" source="c0" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="c1" value="">
+        <mxCell id="ec01" edge="1" parent="1" source="c0" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="c1" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oJzZx-h7CcUvA3fMfb01-2" edge="1" parent="1" source="c1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="c2" value="">
+        <mxCell id="ec12" edge="1" parent="1" source="c1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="c2" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Heiti SC;fontSize=14;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="业务本体" vertex="1">
-          <mxGeometry height="60" width="200" x="640" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="eout" edge="1" parent="1" source="c2" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;fontFamily=Heiti SC;fontSize=13;labelBackgroundColor=#ffffff;" target="out" value="">
+        <mxCell id="eout" edge="1" parent="1" source="c2" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" target="out" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
